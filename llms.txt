@@ -20,3 +20,7 @@
 - [Digital Downloads privacy](https://starli.app/digital-downloads-privacy.html)
 - [Digital Downloads terms](https://starli.app/digital-downloads-terms.html)
 - [Sitemap](https://starli.app/sitemap.xml): Public page directory, including Lithuanian equivalents.
+
+## Resources for agents
+- [AI resource catalog](https://starli.app/.well-known/ai-catalog.json)
+- [Agent Skills index](https://starli.app/.well-known/agent-skills/index.json)

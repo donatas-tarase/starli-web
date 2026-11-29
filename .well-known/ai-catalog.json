@@ -1,0 +1,49 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Starli Labs",
+    "identifier": "https://starli.app"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:starli.app:resource:skills",
+      "displayName": "Starli Labs Agent Skills index",
+      "type": "application/json",
+      "url": "https://starli.app/.well-known/agent-skills/index.json",
+      "representativeQueries": [
+        "How do I find Starli Labs app pricing?",
+        "How do I prepare a Starli Labs project inquiry?"
+      ]
+    },
+    {
+      "identifier": "urn:air:starli.app:resource:site-summary",
+      "displayName": "Starli Labs site directory",
+      "type": "text/plain",
+      "url": "https://starli.app/llms.txt",
+      "representativeQueries": [
+        "What services does Starli Labs offer?",
+        "Where can I find Starli Labs product pages?"
+      ]
+    },
+    {
+      "identifier": "urn:air:starli.app:resource:overview-en",
+      "displayName": "Starli Labs overview in English",
+      "type": "text/markdown",
+      "url": "https://starli.app/index.md",
+      "representativeQueries": [
+        "What kind of apps does Donatas build?",
+        "Who can help improve my Wix store?"
+      ]
+    },
+    {
+      "identifier": "urn:air:starli.app:resource:overview-lt",
+      "displayName": "Starli Labs overview in Lithuanian",
+      "type": "text/markdown",
+      "url": "https://starli.app/lt/index.md",
+      "representativeQueries": [
+        "Kas kuria programėles internetinėms parduotuvėms?",
+        "Kaip susisiekti su Donatu dėl projekto?"
+      ]
+    }
+  ]
+}

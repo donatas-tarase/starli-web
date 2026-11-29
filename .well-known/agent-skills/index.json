@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "starli-labs",
+      "type": "skill-md",
+      "description": "Find Starli Labs services, selected projects, product listings and contact details. Use when comparing work for an online store, checking app pricing or preparing a project inquiry in English or Lithuanian.",
+      "url": "/.well-known/agent-skills/starli-labs/SKILL.md",
+      "digest": "sha256:726a90bd481ee540c8b2a6cc5e03bfe6e5c8d242598f20258971bcbd948fd170"
+    }
+  ]
+}
