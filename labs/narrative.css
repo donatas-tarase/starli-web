@@ -101,3 +101,8 @@
 
 /* Published Workflow app portfolio card. */
 .product-workflow-automation .product-media{background:#31ec56}
+
+.product-create-your-own-box{position:relative}
+.product-create-your-own-box .box-card-title::after{content:"";position:absolute;inset:0;z-index:1}
+.product-create-your-own-box :is(.product-open,.product-image-link,.product-detail-links a){position:relative;z-index:2}
+.product-create-your-own-box .box-card-title:focus-visible::after{outline:3px solid black;outline-offset:4px}
