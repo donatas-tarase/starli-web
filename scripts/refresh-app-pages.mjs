@@ -329,7 +329,7 @@ ${tiers}
       `          ${translated('dt', title, lt.deliveryChecks[i][0])}${translated('dd', note, lt.deliveryChecks[i][1])}`).join('\n');
     page = replaceBlock(page, 'DEMO HELP', `${faq}
         <details id="delivery-checks">
-          ${translated('summary','How do limits, expiry and refunds affect access?', 'Kaip limitai, galiojimas ir grąžinimai keičia prieigą?')}
+          ${translated('summary','Which files can buyers access and for how long?', 'Kuriuos failus pirkėjas gali pasiekti ir kiek laiko?')}
           <dl>
 ${checks}
           </dl>

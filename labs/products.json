@@ -31,9 +31,11 @@
       ],
       "faq": [
         "Does online viewing prevent copies?",
-        "Pro online viewing removes the app’s download button. Buyers can still take screenshots. Check whether your Wix product or another delivery channel sends the original file separately."
+        "Pro online viewing removes the app’s download button. Buyers can still take screenshots. Before enabling View online, check whether Wix or another service also delivers the original PDF."
       ],
       "deliveryChecks": [
+        ["Wix digital product", "Wix can deliver its attached file separately. If you want the original PDF to open only in the viewer, attach a short guide to the Wix product and add the original only in Digital Downloads. Check the thank-you page, both emails and My Orders with a test purchase."],
+        ["Physical product with a file", "In Digital Downloads, link the file to the product or variant. The buyer receives the app’s email. Check your Wix shipping settings because the product still requires physical fulfillment."],
         ["Multiple files and limits", "A Wix test order carried both a PDF viewing link and a download link. Opening the file list used no downloads. A two-download limit allowed two downloads and blocked the third. The limit can apply to the order or to individual files."],
         ["Resending the email", "An integration test confirmed that a resend requests delivery to the verified buyer and adds an attempt to Activity. Check the delivery status separately."],
         ["Expiry", "The hosted PDF viewer blocked an expired link. An after-payment window starts at payment. A first-download window starts at the first download. A fixed expiry uses the configured date."],
@@ -55,9 +57,11 @@
       ],
       "faq": [
         "Ar peržiūra internete apsaugo nuo kopijavimo?",
-        "„Pro“ peržiūroje programėlė nerodo atsisiuntimo mygtuko. Pirkėjas vis tiek gali daryti ekrano kopijas. Patikrink, ar „Wix“ prekė arba kitas pristatymo kanalas atskirai nesuteikia originalaus failo."
+        "„Pro“ peržiūroje programėlė nerodo atsisiuntimo mygtuko. Pirkėjas vis tiek gali daryti ekrano kopijas. Prieš įjungdamas „View online“, patikrink, ar „Wix“ arba kita paslauga atskirai nepateikia originalaus PDF."
       ],
       "deliveryChecks": [
+        ["Skaitmeninė „Wix“ prekė", "„Wix“ gali atskirai pateikti prie prekės pridėtą failą. Jei originalų PDF nori rodyti tik naršyklėje, prie „Wix“ prekės pridėk trumpą instrukciją, o originalą įkelk tik į „Digital Downloads“. Atlik bandomąjį pirkimą ir patikrink padėkos puslapį, abu laiškus bei „My Orders“."],
+        ["Fizinė prekė su failu", "Programėlėje „Digital Downloads“ susiek failą su preke arba jos variantu. Pirkėjas gaus programėlės laišką. Patikrink „Wix“ pristatymo nustatymus, nes fizinę prekę vis tiek reikia pristatyti."],
         ["Keli failai ir limitai", "„Wix“ bandymo užsakyme veikė PDF peržiūros ir atsisiuntimo nuorodos. Failų sąrašo atvėrimas limito nenaudojo. Nustačius du atsisiuntimus, trečias buvo užblokuotas. Limitas gali būti bendras užsakymui arba taikomas atskiram failui."],
         ["Pakartotinis laiškas", "Integracijos testas patvirtino, kad pakartotinė užklausa siunčiama patikrintam pirkėjui ir bandymas įrašomas „Activity“. Pristatymo būseną tikrink atskirai."],
         ["Galiojimas", "PDF peržiūra atmetė nuorodą pasibaigus galiojimui. Laikotarpis po apmokėjimo prasideda apmokėjus, o laikotarpis po pirmo atsisiuntimo – pirmą kartą atsisiuntus failą. Fiksuotas galiojimas baigiasi nustatytą dieną."],
