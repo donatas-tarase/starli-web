@@ -1,0 +1,30 @@
+.apps-section { scroll-margin-top: 6rem; }
+.apps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr)); gap: 1rem; }
+.apps-card, .app-demo { display: grid; align-content: start; gap: .85rem; padding: clamp(1rem, 3vw, 2rem); border: 2px solid #171717; background: #fffdf6; }
+.apps-card h3, .apps-card p, .app-demo p { margin: 0; }
+.apps-card a, .app-product section a:not(.button) { text-decoration: underline; text-underline-offset: .15em; }
+.apps-card-links, .app-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.25rem; }
+.app-product { padding-block: clamp(2.5rem, 7vw, 5rem); }
+.app-product section { margin-block-end: clamp(2rem, 6vw, 4.5rem); scroll-margin-top: 6rem; }
+.app-product section:last-child { margin-block-end: 0; }
+.app-product h1 { font-size: clamp(2.8rem, 6vw, 5.5rem); line-height: 1; margin: .2em 0; letter-spacing: -.06em; }
+.app-product h2 { font-size: clamp(1.65rem, 4vw, 2.7rem); line-height: 1.1; margin: 0 0 .75rem; }
+.app-product h3 { margin: 0; }
+.app-product p { max-width: 66ch; }
+.app-hero { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 5vw, 4rem); align-items: center; }
+.app-hero img { width: 100%; height: auto; border: 2px solid #171717; }
+.app-actions .button { min-height: 44px; }
+.app-steps { padding-inline-start: 1.5rem; }
+.app-steps li { margin-block: .5rem; }
+.app-product figure { margin: 0; }
+.app-product blockquote { margin: 0 0 .25rem; font-weight: 700; }
+.app-product details summary { cursor: pointer; font-weight: 700; }
+.app-demo { max-width: 780px; }
+.app-demo [hidden] { display: none; }
+.app-demo button { width: fit-content; min-height: 44px; padding: .55em .85em; font: inherit; font-weight: 700; color: #171717; background: white; border: 2px solid #171717; cursor: pointer; }
+.app-demo button:hover { background: #edf4dc; }
+.app-demo button:disabled { opacity: .55; cursor: default; }
+.app-demo input { max-width: 100%; min-height: 44px; padding: .35rem; font: inherit; }
+.app-demo ul { padding-inline-start: 1.5rem; margin-block: 0; }
+.app-demo-row { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+@media (max-width: 720px) { .app-hero { grid-template-columns: 1fr; } }

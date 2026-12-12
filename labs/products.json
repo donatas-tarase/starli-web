@@ -1,0 +1,268 @@
+{
+  "digital-downloads": {
+    "name": "Digital Downloads PDF+",
+    "wix": "https://www.wix.com/app-market/digital-downloads",
+    "support": "support@starli.app",
+    "checked": "2026-12-12",
+    "demo": "/digital-downloads-demo.html#feature-pdf",
+    "image": "/assets/downloads-demo/pdf-stamp.jpg",
+    "plans": {
+      "Free": [
+        "1 product · 5 orders/month · 500 MB. Up to 5 downloads per order within 30 days of payment.",
+        "1 prekė, 5 užsakymai per mėnesį ir 500 MB. Iki 5 atsisiuntimų vienam užsakymui per 30 dienų nuo apmokėjimo."
+      ],
+      "Growth": [
+        "15 products · 100 orders/month · 2 GB. Set custom limits and expiry and manage access.",
+        "15 prekių, 100 užsakymų per mėnesį ir 2 GB. Nustatyk atsisiuntimų limitą, galiojimo laiką ir valdyk prieigą."
+      ],
+      "Pro": [
+        "Unlimited products, orders and storage. Online PDF viewing, PDF stamping, file versions and updates for previous buyers.",
+        "Neribojamas prekių ir užsakymų skaičius bei saugykla. PDF peržiūra naršyklėje, PDF žymos, failų versijos ir atnaujinimai ankstesniems pirkėjams."
+      ]
+    },
+    "en": {
+      "title": "Sell the PDF. Choose how buyers can read it.",
+      "summary": "Deliver files after payment. Set download rules or let buyers read a personalized PDF online with Pro.",
+      "action": "View a sample PDF",
+      "steps": [
+        "Attach files to a product or variant in Wix Stores.",
+        "Choose the delivery mode and access rules.",
+        "After payment, the buyer receives a private link."
+      ],
+      "faq": [
+        "Does online viewing prevent copies?",
+        "Pro online viewing removes the app’s download button. Buyers can still take screenshots. Check whether your Wix product or another delivery channel sends the original file separately."
+      ],
+      "review": [
+        "Has been a wonderful way to deliver my PDFs to customers.",
+        "Ramuelrodri, Wix App Market"
+      ]
+    },
+    "lt": {
+      "title": "Parduok PDF. Pasirink, kaip pirkėjai jį skaitys.",
+      "summary": "Pristatyk failus po apmokėjimo. Nustatyk atsisiuntimo taisykles arba su „Pro“ leisk pirkėjams skaityti pažymėtą PDF naršyklėje.",
+      "action": "Atverti PDF pavyzdį",
+      "steps": [
+        "Susiek failus su „Wix Stores“ preke arba jos variantu.",
+        "Pasirink pristatymo režimą ir prieigos taisykles.",
+        "Apmokėjęs pirkėjas gaus privačią nuorodą."
+      ],
+      "faq": [
+        "Ar peržiūra internete apsaugo nuo kopijavimo?",
+        "„Pro“ peržiūroje programėlė nerodo atsisiuntimo mygtuko. Pirkėjas vis tiek gali daryti ekrano kopijas. Patikrink, ar „Wix“ prekė arba kitas pristatymo kanalas atskirai nesuteikia originalaus failo."
+      ],
+      "review": [
+        "Has been a wonderful way to deliver my PDFs to customers.",
+        "Ramuelrodri, Wix App Market"
+      ]
+    }
+  },
+  "create-your-own-box": {
+    "name": "Create Your Own Box",
+    "wix": "https://www.wix.com/app-market/starli-labs-create-your-own-bundle",
+    "support": "support@starli.app",
+    "checked": "2026-12-12",
+    "demo": "/create-your-own-box-demo.html#build",
+    "image": "/assets/box-demo/shopper-choices.webp",
+    "plans": {
+      "Free": [
+        "1 active box · 1 step · up to 10 choices.",
+        "1 aktyvi dėžutė, 1 žingsnis, iki 10 pasirinkimų."
+      ],
+      "Pro": [
+        "Unlimited active boxes, up to 10 steps and up to 1,000 choices per step. Additional design controls.",
+        "Neribotas aktyvių dėžučių skaičius, iki 10 žingsnių ir iki 1 000 pasirinkimų per žingsnį. Papildomi dizaino nustatymai."
+      ]
+    },
+    "en": {
+      "title": "Let shoppers build their own box.",
+      "summary": "Set what goes into a box and let shoppers choose their favorites. Try a box of four cookies.",
+      "action": "Build a cookie box",
+      "steps": [
+        "Pick eligible Wix Stores products and variants.",
+        "Set the quantity rules and the price.",
+        "Add the box widget and test the published shopper path."
+      ],
+      "faq": [
+        "Which widget should I add?",
+        "The standalone Create Your Own Bundle widget gives shoppers a separate box builder. Linked Bundle belongs on a Wix Stores product page. If a box requires choices, test every Wix purchase button before selling it."
+      ],
+      "review": [
+        "This app does exactly what I need.",
+        "Gebenuido, Wix App Market"
+      ]
+    },
+    "lt": {
+      "title": "Leisk pirkėjams susikomplektuoti dėžutę.",
+      "summary": "Parink dėžutės asortimentą ir leisk pirkėjams išsirinkti. Išbandyk keturių sausainių dėžutę.",
+      "action": "Sudėti sausainių dėžutę",
+      "steps": [
+        "Pasirink „Wix Stores“ prekes ir jų variantus.",
+        "Nustatyk kiekius ir kainą.",
+        "Įdėk valdiklį ir paskelbtoje parduotuvėje patikrink, ar pirkėjas gali užbaigti pasirinkimą."
+      ],
+      "faq": [
+        "Kurį valdiklį įdėti?",
+        "„Create Your Own Bundle“ valdiklis skirtas atskiram dėžučių rinkiniui, o „Linked Bundle“ – „Wix Stores“ prekės puslapiui. Jei pasirinkimai privalomi, prieš parduodamas išbandyk visus „Wix“ pirkimo mygtukus."
+      ],
+      "review": [
+        "This app does exactly what I need.",
+        "Gebenuido, Wix App Market"
+      ]
+    }
+  },
+  "smart-cart-upsell": {
+    "name": "Smart Cart Upsell",
+    "wix": "https://www.wix.com/app-market/starli-labs-smart-cart-offers",
+    "support": "support@starli.app",
+    "checked": "2026-12-12",
+    "demo": "#demo",
+    "image": "/labs/assets/smart-cart-example.jpg",
+    "plans": {
+      "Free": [
+        "1 saved offer, including a draft. Recommend a complementary item at catalog price in the side cart and track views and adds.",
+        "1 išsaugotas pasiūlymas, įskaitant juodraštį. Siūlyk susijusią prekę katalogo kaina šoniniame krepšelyje ir stebėk parodymus bei pridėjimus."
+      ],
+      "Pro": [
+        "Up to 25 active or scheduled offers, unlimited drafts, extra-unit and cart-total rules, checkout offers, discounts and revenue reports.",
+        "Iki 25 aktyvių ar suplanuotų pasiūlymų, neriboti juodraščiai, papildomo vieneto ir krepšelio sumos taisyklės, pasiūlymai atsiskaitant, nuolaidos ir pajamų ataskaitos."
+      ]
+    },
+    "en": {
+      "title": "Would you like filters with that coffee?",
+      "summary": "Try a side cart offer. Add one product and watch the total change.",
+      "action": "Try the $22 cart",
+      "steps": [
+        "Choose a Wix Stores item and a complementary product.",
+        "Add the offer placement and activate the offer.",
+        "Open your published side cart with the trigger item and check the offer."
+      ],
+      "faq": [
+        "Can I show offers at checkout?",
+        "Checkout placement is a Pro feature. Free shows one eligible complementary offer in the side cart. A draft counts toward the Free limit."
+      ]
+    },
+    "lt": {
+      "title": "Prie kavos – filtrų?",
+      "summary": "Išbandyk pasiūlymą šoniniame krepšelyje. Pridėk prekę ir pažiūrėk, kaip pasikeičia suma.",
+      "action": "Išbandyti 22 USD krepšelį",
+      "steps": [
+        "Pasirink „Wix Stores“ prekę ir tinkamą priedą.",
+        "Įdėk pasiūlymo valdiklį ir aktyvuok pasiūlymą.",
+        "Viešoje parduotuvėje įdėk pradinę prekę ir patikrink jos pasiūlymą šoniniame krepšelyje."
+      ],
+      "faq": [
+        "Ar galiu rodyti pasiūlymus atsiskaitant?",
+        "Pasiūlymai atsiskaitant galimi su „Pro“. Nemokamame plane rodomas vienas tinkamas pasiūlymas šoniniame krepšelyje. Į nemokamo plano limitą įskaitomas ir juodraštis."
+      ]
+    }
+  },
+  "search-filter": {
+    "name": "Product Search & Filter",
+    "wix": "https://www.wix.com/app-market/starli-labs-search-filter",
+    "support": "searchandfilter@starli.app",
+    "checked": "2026-12-12",
+    "demo": "#demo",
+    "image": "/labs/assets/search-1.png",
+    "plans": {
+      "Free": [
+        "Unlimited shopper searches across up to 20 products, with up to 3 filters.",
+        "Neribotas paieškų skaičius iki 20 prekių kataloge, iki 3 filtrų."
+      ],
+      "Pro": [
+        "Unlimited searchable products and filters. Hourly product sync, synonyms, redirects and pinned results.",
+        "Neribotas prekių ir filtrų skaičius. Prekių sinchronizacija kas valandą, sinonimai, nukreipimai ir iškeliamos prekės."
+      ]
+    },
+    "en": {
+      "title": "Your shopper says “hoodie”. Your catalog says “sweatshirt”.",
+      "summary": "Try the same search before and after adding a synonym.",
+      "action": "Try the search",
+      "steps": [
+        "Sync the Wix Stores catalog and check how many products shoppers can find.",
+        "Add the search bar in the Wix Editor and confirm the results page.",
+        "Try an actual shopper query on mobile after publishing."
+      ],
+      "faq": [
+        "Can shoppers search a catalog larger than 20 items?",
+        "Free supports up to 20 searchable products and unlimited queries. Confirm which products are indexed before replacing your existing search. Pro removes the catalog limit."
+      ],
+      "review": [
+        "Finally a search bar that looks good on mobile",
+        "Miglegoroskinaite, Wix App Market"
+      ]
+    },
+    "lt": {
+      "title": "Pirkėjas ieško „hoodie“. Kataloge įrašyta „sweatshirt“.",
+      "summary": "Pakartok tą pačią paiešką įjungęs sinonimą ir palygink rezultatus.",
+      "action": "Išbandyti paiešką",
+      "steps": [
+        "Sinchronizuok „Wix Stores“ katalogą ir patikrink, kiek prekių galima rasti.",
+        "Įdėk paieškos juostą „Wix“ redaktoriuje ir patikrink rezultatų puslapį.",
+        "Paskelbtoje parduotuvėje telefone išbandyk tikrą pirkėjo užklausą."
+      ],
+      "faq": [
+        "Ar pirkėjai gali ieškoti didesniame nei 20 prekių kataloge?",
+        "Nemokamame plane paieškų skaičius neribojamas, o ieškoti galima iki 20 prekių. Prieš pakeisdamas esamą paiešką patikrink, kurios prekės įtrauktos. „Pro“ panaikina katalogo apribojimą."
+      ],
+      "review": [
+        "Finally a search bar that looks good on mobile",
+        "Miglegoroskinaite, Wix App Market"
+      ]
+    }
+  },
+  "workflow-automation": {
+    "name": "Workflow Automation & Triggers",
+    "wix": "https://www.wix.com/app-market/349bea0d-8a34-4355-a0fa-32ffef3095a4",
+    "support": "support@starli.app",
+    "checked": "2026-12-12",
+    "demo": "#demo",
+    "image": "/labs/assets/workflow-market-2.png",
+    "plans": {
+      "Free": [
+        "1 active workflow and 10 triggers/month.",
+        "1 aktyvi eiga ir 10 suveikimų per mėnesį."
+      ],
+      "Starter": [
+        "3 active workflows and 100 triggers/month.",
+        "3 aktyvios eigos ir 100 suveikimų per mėnesį."
+      ],
+      "Growth": [
+        "10 active workflows and 1,000 triggers/month.",
+        "10 aktyvių eigų ir 1 000 suveikimų per mėnesį."
+      ],
+      "Pro": [
+        "Unlimited active workflows and triggers. Separate limits may apply to connected services.",
+        "Neribojamas aktyvių eigų ir suveikimų skaičius. Susietos paslaugos gali taikyti savo limitus."
+      ]
+    },
+    "en": {
+      "title": "What happens after an order comes in?",
+      "summary": "See how order events can create tasks and label contacts. This recipe uses Wix Stores. The app lists Wix Stores and Wix CMS as requirements.",
+      "action": "Run a sample order",
+      "steps": [
+        "Choose a Wix Stores order event.",
+        "Set the conditions and select an action.",
+        "Activate the workflow and check the resulting action in its activity log."
+      ],
+      "faq": [
+        "How are triggers counted?",
+        "Matching stages can each use one trigger. An order that matches the new, paid and fulfilled stages can use three triggers. See Wix for the allowance on your plan."
+      ]
+    },
+    "lt": {
+      "title": "Kas nutinka gavus užsakymą?",
+      "summary": "Pažiūrėk, kaip užsakymo įvykiai gali sukurti užduotis ir pažymėti kontaktus. Pavyzdyje naudojama „Wix Stores“. Programėlės reikalavimuose nurodyta „Wix Stores“ ir „Wix CMS“.",
+      "action": "Paleisti bandomąjį užsakymą",
+      "steps": [
+        "Pasirink „Wix Stores“ užsakymo įvykį.",
+        "Nurodyk sąlygas ir pasirink veiksmą.",
+        "Aktyvuok eigą ir patikrink veiksmą jos žurnale."
+      ],
+      "faq": [
+        "Kaip skaičiuojami suveikimai?",
+        "Kiekvienas sąlygas atitikęs etapas gali panaudoti po vieną suveikimą. Jei atitinka visi trys užsakymo etapai, gali būti panaudoti trys suveikimai. Savo plano limitą patikrink „Wix“."
+      ]
+    }
+  }
+}

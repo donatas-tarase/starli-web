@@ -1,10 +1,18 @@
-LABAS, AŠ DONATAS · STARLI LABS
+<!-- BEGIN TEXT CATALOG -->
+# Pasirink „Wix“ programėlę ir ją išbandyk.
 
-# Kuriu programėles ir svetaines tavo verslui.
+Pristatyk failus, kurk dovanų dėžutes, siūlyk priedus, tobulink prekių paiešką arba automatizuok užsakymų darbus.
 
-Wix ir Shopify programėlės, WooCommerce įskiepiai ir individualios svetainės. Papasakok, ką nori sukurti ar patobulinti — kartu rasime, nuo ko pradėti.
+## Wix programėlės
 
-[Papasakok apie projektą ↗](https://starli.app/lt/#contact) [Peržiūrėk darbus →](https://starli.app/lt/labs/work.html) [Mano istorija ↓](https://starli.app/lt/#about)
+- [Digital Downloads PDF+](https://starli.app/lt/labs/digital-downloads.html) — Pristatyk failus po apmokėjimo. Nustatyk atsisiuntimo taisykles arba su „Pro“ leisk pirkėjams skaityti pažymėtą PDF naršyklėje.
+- [Create Your Own Box](https://starli.app/lt/labs/create-your-own-box.html) — Parink dėžutės asortimentą ir leisk pirkėjams išsirinkti. Išbandyk keturių sausainių dėžutę.
+- [Smart Cart Upsell](https://starli.app/lt/labs/smart-cart-upsell.html) — Išbandyk pasiūlymą šoniniame krepšelyje. Pridėk prekę ir pažiūrėk, kaip pasikeičia suma.
+- [Product Search & Filter](https://starli.app/lt/labs/search-filter.html) — Pakartok tą pačią paiešką įjungęs sinonimą ir palygink rezultatus.
+- [Workflow Automation & Triggers](https://starli.app/lt/labs/workflow-automation.html) — Pažiūrėk, kaip užsakymo įvykiai gali sukurti užduotis ir pažymėti kontaktus. Pavyzdyje naudojama „Wix Stores“. Programėlės reikalavimuose nurodyta „Wix Stores“ ir „Wix CMS“.
+
+[Darbų aplankas](https://starli.app/lt/labs/work.html) · [Paslaugos](https://starli.app/lt/#services) · [Pagalba](mailto:support@starli.app)
+<!-- END TEXT CATALOG -->
 
 ŽMONĖS SAKO
 

@@ -1,10 +1,18 @@
-HI, I’M DONATAS · STARLI LABS
+<!-- BEGIN TEXT CATALOG -->
+# Pick a Wix app and see it in action.
 
-# I build apps and websites for online stores.
+Deliver digital files, build gift boxes, recommend add-ons, improve product search or automate order tasks.
 
-Wix and Shopify apps, WooCommerce plugins and custom websites. Tell me what you want to build or improve, and we’ll work out where to start.
+## Wix apps
 
-[Tell me about your project ↗](https://starli.app/#contact) [See recent work →](https://starli.app/labs/work.html) [My story ↓](https://starli.app/#about)
+- [Digital Downloads PDF+](https://starli.app/labs/digital-downloads.html) — Deliver files after payment. Set download rules or let buyers read a personalized PDF online with Pro.
+- [Create Your Own Box](https://starli.app/labs/create-your-own-box.html) — Set what goes into a box and let shoppers choose their favorites. Try a box of four cookies.
+- [Smart Cart Upsell](https://starli.app/labs/smart-cart-upsell.html) — Try a side cart offer. Add one product and watch the total change.
+- [Product Search & Filter](https://starli.app/labs/search-filter.html) — Try the same search before and after adding a synonym.
+- [Workflow Automation & Triggers](https://starli.app/labs/workflow-automation.html) — See how order events can create tasks and label contacts. This recipe uses Wix Stores. The app lists Wix Stores and Wix CMS as requirements.
+
+[Portfolio](https://starli.app/labs/work.html) · [Services](https://starli.app/#services) · [Support](mailto:support@starli.app)
+<!-- END TEXT CATALOG -->
 
 IN THEIR WORDS
 

@@ -158,3 +158,13 @@ Before deployment review only this change's files and preserve all other local
 work. Pre-change copies are in `preview/dd-analytics-2026-11-15/`. The project's
 AGENTS.md prohibits pushing/publishing/deploying without an explicit override.
 The owner authorized publication of these analytics changes on November 15, 2026.
+
+### Wix product pages
+
+Update plan limits, links, support addresses and EN/LT copy in
+`labs/products.json`. After checking the active plans against Wix and the
+app's entitlements, update the verification date and run
+`node scripts/refresh-app-pages.mjs`. The output is committed as static HTML.
+Use `node scripts/refresh-app-pages.mjs --check` to verify that it is current.
+Use the same plan limits for support replies and check gallery captions for any
+limits affected by the change.
