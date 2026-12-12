@@ -46,6 +46,28 @@ for (const [slug, app] of entries) {
 }
 
 const appPath = (slug, lang) => `${lang === 'lt' ? '/lt' : ''}/labs/${slug}.html`;
+const supportOption = process.argv.indexOf('--support');
+if (supportOption !== -1) {
+  const lang = process.argv[supportOption + 1];
+  assert.ok(['en', 'lt'].includes(lang), 'Use --support en or --support lt.');
+  const lt = lang === 'lt';
+  const heading = lt ? 'Programėlių planų atsakymų šablonai' : 'App plan support replies';
+  const replies = entries.map(([slug, app]) => {
+    const limits = Object.entries(app.plans).map(([name, translated]) =>
+      `- **${name}** · ${translated[lt ? 1 : 0]}`).join('\n');
+    return [
+      `## ${app.name}`,
+      '',
+      limits,
+      '',
+      lt ? 'Jei naudoji ankstesnį planą, jo limitai gali skirtis.' : 'If you use an earlier plan, its limits may differ.',
+      '',
+      `[${lt ? 'Dabartinės kainos „Wix“' : 'Current pricing on Wix'}](${app.wix}) · [${lt ? 'Planų palyginimas' : 'Compare plans'}](${base}${appPath(slug, lang)}#plans)`,
+    ].join('\n');
+  });
+  console.log([`# ${heading}`, ...replies].join('\n\n'));
+  process.exit(0);
+}
 const link = (href, title, attr = '') => `<a href="${escape(href)}"${attr}>${escape(title)}</a>`;
 const markers = (name, body) => `<!-- BEGIN ${name} -->\n${body}\n<!-- END ${name} -->`;
 function replaceBlock(page, name, body) {

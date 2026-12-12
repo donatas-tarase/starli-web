@@ -168,3 +168,7 @@ app's entitlements, update the verification date and run
 Use `node scripts/refresh-app-pages.mjs --check` to verify that it is current.
 Use the same plan limits for support replies and check gallery captions for any
 limits affected by the change.
+
+Generate current plan wording for support with
+`node scripts/refresh-app-pages.mjs --support en` or `--support lt`.
+The reply text and website pages use the same plan config.
