@@ -149,13 +149,13 @@
       ]
     },
     "en": {
-      "title": "Would you like filters with that coffee?",
-      "summary": "Try a side cart offer. Add one product and watch the total change.",
+      "title": "What goes with a bag of coffee?",
+      "summary": "Try three offers in the Wix side cart. Add filters, save on a second bag or get half-price filters when you spend $40 on coffee.",
       "action": "Try the $22 cart",
       "steps": [
-        "Choose a Wix Stores item and a complementary product.",
+        "Choose a complementary product, an extra unit or a spend threshold. Set the rule and pick the item to offer.",
         "Add the offer placement and activate the offer.",
-        "Open your published side cart with the trigger item and check the offer."
+        "On your published site, add enough items to meet the rule and check the offer in the side cart."
       ],
       "faq": [
         "Can I show offers at checkout?",
@@ -163,13 +163,13 @@
       ]
     },
     "lt": {
-      "title": "Prie kavos – filtrų?",
-      "summary": "Išbandyk pasiūlymą šoniniame krepšelyje. Pridėk prekę ir pažiūrėk, kaip pasikeičia suma.",
+      "title": "Ką pasiūlyti perkant kavą?",
+      "summary": "Išbandyk tris pasiūlymus „Wix“ krepšelyje. Pridėk filtrų, įsidėk antrą kavos pakuotę pigiau arba pirk kavos už 40 USD ir gauk 50 % nuolaidą filtrams.",
       "action": "Išbandyti 22 USD krepšelį",
       "steps": [
-        "Pasirink „Wix Stores“ prekę ir tinkamą priedą.",
+        "Pasirink, kada rodyti pasiūlymą ir ką siūlyti – susijusią prekę, papildomą vienetą ar prekę pasiekus nustatytą sumą.",
         "Įdėk pasiūlymo valdiklį ir aktyvuok pasiūlymą.",
-        "Viešoje parduotuvėje įdėk pradinę prekę ir patikrink jos pasiūlymą šoniniame krepšelyje."
+        "Parduotuvėje įsidėk tiek prekių, kad galiotų pasiūlymas, ir patikrink jį šoniniame krepšelyje."
       ],
       "faq": [
         "Ar galiu rodyti pasiūlymus atsiskaitant?",

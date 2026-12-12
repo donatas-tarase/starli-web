@@ -3,8 +3,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Smart Cart Upsell | Starli Labs</title>
-  <meta name="description" content="Try a side cart offer. Add one product and watch the total change.">
-  <meta property="og:description" content="Try a side cart offer. Add one product and watch the total change.">
+  <meta name="description" content="Try three offers in the Wix side cart. Add filters, save on a second bag or get half-price filters when you spend $40 on coffee.">
+  <meta property="og:description" content="Try three offers in the Wix side cart. Add filters, save on a second bag or get half-price filters when you spend $40 on coffee.">
   <meta property="og:title" content="Smart Cart Upsell | Starli Labs">
   <meta property="og:image" content="https://starli.app/labs/assets/app-studio/smart-cart-upsell-social.jpg">
   <meta property="og:image:width" content="1200">
@@ -22,7 +22,8 @@
   <link rel="stylesheet" href="/labs/narrative.css">
   <link rel="stylesheet" href="/labs/apps.css?v=5da5da73">
   <script src="/labs/portfolio.js" defer></script>
-  <script src="/labs/apps-demo.js" defer></script>
+  <link rel="stylesheet" href="/labs/cart-demo.css?v=ca6795c0">
+  <script src="/labs/cart-demo.js?v=e4e81de6" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,31 +32,84 @@
   <div class="app-hero">
     <div class="app-intro">
       <p class="eyebrow">Smart Cart Upsell</p>
-      <h1>Would you like filters with that coffee?</h1>
-      <p>Try a side cart offer. Add one product and watch the total change.</p>
+      <h1>What goes with a bag of coffee?</h1>
+      <p>Try three offers in the Wix side cart. Add filters, save on a second bag or get half-price filters when you spend $40 on coffee.</p>
       <a href="https://www.wix.com/app-market/starli-labs-smart-cart-offers" class="button primary-contact">Get it on Wix</a>
     </div>
-    <section id="demo" aria-labelledby="demo-title">
-      <h2 id="demo-title">Try the $22 cart</h2>
-      <div class="app-demo" data-cart-demo>
-      <p>Coffee · $22</p>
-      <div class="app-demo-row" data-filters hidden>Coffee filters · $8
-        <button type="button">Remove filters</button></div>
-      <p role="status">Total <strong data-total>$22</strong></p>
-      <div class="app-demo-row">
-        <button type="button" data-add>Add coffee filters · $8</button>
-        <button type="button" data-dismiss>Dismiss offer</button>
-        <button type="button" data-reset>Reset cart</button>
+    <section id="demo" aria-labelledby="demo-title" data-cart-demo>
+      <div class="cart-types" role="group" aria-label="Offer type">
+        <button type="button" data-example="complementary" aria-pressed="true">Complementary product</button>
+        <button type="button" data-example="extra_unit" aria-pressed="false">Extra unit<small>Pro</small></button>
+        <button type="button" data-example="spend_threshold" aria-pressed="false">Spend threshold<small>Pro</small></button>
       </div>
-      <details><summary>Checkout offer · Pro</summary>
-        <p>Sample checkout: Coffee $22. Add coffee filters for $8 before paying. The final total would be $30.</p></details>
-    </div>
+      <div class="cart-head">
+        <h2 id="demo-title"><span data-cart-title>Cart</span><span data-checkout-title hidden>Order summary</span> (<span data-count>1</span>)</h2>
+        <button type="button" data-reset>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3v7h7M3 10a9 9 0 1 1 1.4 7"/></svg>
+          Reset cart
+        </button>
+      </div>
+      <div class="cart-lines">
+        <div class="cart-line" data-line="coffee">
+          <span class="cart-photo coffee" aria-hidden="true"></span>
+          <div class="cart-name"><span>House Blend Coffee</span><small>Whole bean · 250 g</small></div>
+          <button type="button" data-remove aria-label="Remove · House Blend Coffee">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 5h18M9 5V2h6v3M5 5l1 16h12l1-16M10 9v8m4-8v8"/></svg>
+          </button>
+          <div class="cart-quantity">
+            <button type="button" data-minus aria-label="Decrease quantity · House Blend Coffee">−</button>
+            <span data-qty>1</span>
+            <button type="button" data-plus aria-label="Increase quantity · House Blend Coffee">+</button>
+          </div>
+          <span class="cart-price"><del hidden></del> <span data-line-price>$22.00</span></span>
+        </div>
+        <div class="cart-line" data-line="filters" hidden>
+          <span class="cart-photo filters" aria-hidden="true"></span>
+          <div class="cart-name"><span>Paper Coffee Filters</span><small>100 filters</small></div>
+          <button type="button" data-remove aria-label="Remove · Paper Coffee Filters">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 5h18M9 5V2h6v3M5 5l1 16h12l1-16M10 9v8m4-8v8"/></svg>
+          </button>
+          <div class="cart-quantity">
+            <button type="button" data-minus aria-label="Decrease quantity · Paper Coffee Filters">−</button>
+            <span data-qty>1</span>
+            <button type="button" data-plus aria-label="Increase quantity · Paper Coffee Filters">+</button>
+          </div>
+          <span class="cart-price"><del hidden></del> <span data-line-price>$22.00</span></span>
+        </div>
+        <p data-empty hidden>Your cart is empty.</p>
+      </div>
+      <article class="sc-offer">
+        <div class="sc-heading">
+          <p class="sc-eyebrow">A little something extra</p>
+          <h3 class="sc-title">Make it a perfect brew</h3>
+          <p class="sc-body">Paper filters that pair perfectly with your coffee.</p>
+        </div>
+        <div class="sc-product">
+          <span class="cart-photo sc-image filters" aria-hidden="true"></span>
+          <div class="sc-product-detail">
+            <strong class="sc-product-name">Paper Coffee Filters</strong>
+            <div class="sc-prices"><strong>$8.00</strong><del hidden></del></div>
+            <div class="sc-actions">
+              <button type="button" class="sc-add" data-add>Add filters</button>
+              <button type="button" class="sc-dismiss" data-dismiss>No thanks</button>
+            </div>
+          </div>
+        </div>
+        <p class="sc-notice">Physical items may require delivery. Review shipping at checkout.</p>
+      </article>
+      <div role="status" aria-atomic="true">
+        <p data-feedback></p>
+        <p class="cart-total">Estimated total <strong data-total>$22.00</strong></p>
+      </div>
+      <button type="button" data-checkout>Preview checkout · Pro</button>
+      <button type="button" data-back hidden>Back to cart</button>
+      <noscript>Enable JavaScript to try the offers.</noscript>
       <p class="demo-note">Sample data only. No purchases or store changes.</p>
     </section>
   </div>
   <section id="setup" aria-labelledby="steps-title">
     <h2 id="steps-title">How to get started</h2>
-    <ol class="app-steps"><li>Choose a Wix Stores item and a complementary product.</li><li>Add the offer placement and activate the offer.</li><li>Open your published side cart with the trigger item and check the offer.</li></ol>
+    <ol class="app-steps"><li>Choose a complementary product, an extra unit or a spend threshold. Set the rule and pick the item to offer.</li><li>Add the offer placement and activate the offer.</li><li>On your published site, add enough items to meet the rule and check the offer in the side cart.</li></ol>
   </section>
   <section id="plans" aria-labelledby="plan-title">
     <h2 id="plan-title">Plan limits</h2>

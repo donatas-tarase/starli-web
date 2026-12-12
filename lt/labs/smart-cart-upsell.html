@@ -3,8 +3,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Smart Cart Upsell | Starli Labs</title>
-  <meta name="description" content="Išbandyk pasiūlymą šoniniame krepšelyje. Pridėk prekę ir pažiūrėk, kaip pasikeičia suma.">
-  <meta property="og:description" content="Išbandyk pasiūlymą šoniniame krepšelyje. Pridėk prekę ir pažiūrėk, kaip pasikeičia suma.">
+  <meta name="description" content="Išbandyk tris pasiūlymus „Wix“ krepšelyje. Pridėk filtrų, įsidėk antrą kavos pakuotę pigiau arba pirk kavos už 40 USD ir gauk 50 % nuolaidą filtrams.">
+  <meta property="og:description" content="Išbandyk tris pasiūlymus „Wix“ krepšelyje. Pridėk filtrų, įsidėk antrą kavos pakuotę pigiau arba pirk kavos už 40 USD ir gauk 50 % nuolaidą filtrams.">
   <meta property="og:title" content="Smart Cart Upsell | Starli Labs">
   <meta property="og:image" content="https://starli.app/labs/assets/app-studio/smart-cart-upsell-social.jpg">
   <meta property="og:image:width" content="1200">
@@ -22,7 +22,8 @@
   <link rel="stylesheet" href="/labs/narrative.css">
   <link rel="stylesheet" href="/labs/apps.css?v=5da5da73">
   <script src="/labs/portfolio.js" defer></script>
-  <script src="/labs/apps-demo.js" defer></script>
+  <link rel="stylesheet" href="/labs/cart-demo.css?v=ca6795c0">
+  <script src="/labs/cart-demo.js?v=e4e81de6" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Pereiti prie turinio</a>
@@ -31,31 +32,84 @@
   <div class="app-hero">
     <div class="app-intro">
       <p class="eyebrow">Smart Cart Upsell</p>
-      <h1>Prie kavos – filtrų?</h1>
-      <p>Išbandyk pasiūlymą šoniniame krepšelyje. Pridėk prekę ir pažiūrėk, kaip pasikeičia suma.</p>
+      <h1>Ką pasiūlyti perkant kavą?</h1>
+      <p>Išbandyk tris pasiūlymus „Wix“ krepšelyje. Pridėk filtrų, įsidėk antrą kavos pakuotę pigiau arba pirk kavos už 40 USD ir gauk 50 % nuolaidą filtrams.</p>
       <a href="https://www.wix.com/app-market/starli-labs-smart-cart-offers" class="button primary-contact">Įdiegti per „Wix“</a>
     </div>
-    <section id="demo" aria-labelledby="demo-title">
-      <h2 id="demo-title">Išbandyti 22 USD krepšelį</h2>
-      <div class="app-demo" data-cart-demo>
-      <p>Kava · 22 USD</p>
-      <div class="app-demo-row" data-filters hidden>Kavos filtrai · 8 USD
-        <button type="button">Pašalinti filtrus</button></div>
-      <p role="status">Iš viso <strong data-total>22 USD</strong></p>
-      <div class="app-demo-row">
-        <button type="button" data-add>Pridėti kavos filtrų · 8 USD</button>
-        <button type="button" data-dismiss>Atmesti pasiūlymą</button>
-        <button type="button" data-reset>Pradėti iš naujo</button>
+    <section id="demo" aria-labelledby="demo-title" data-cart-demo>
+      <div class="cart-types" role="group" aria-label="Pasiūlymo tipas">
+        <button type="button" data-example="complementary" aria-pressed="true">Susijusi prekė</button>
+        <button type="button" data-example="extra_unit" aria-pressed="false">Papildomas vienetas<small>Pro</small></button>
+        <button type="button" data-example="spend_threshold" aria-pressed="false">Krepšelio suma<small>Pro</small></button>
       </div>
-      <details><summary>Pasiūlymas atsiskaitant · „Pro“</summary>
-        <p>Atsiskaitymo pavyzdys. Kava kainuoja 22 USD. Pridėjus filtrų už 8 USD, galutinė suma būtų 30 USD.</p></details>
-    </div>
+      <div class="cart-head">
+        <h2 id="demo-title"><span data-cart-title>Krepšelis</span><span data-checkout-title hidden>Užsakymo suvestinė</span> (<span data-count>1</span>)</h2>
+        <button type="button" data-reset>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3v7h7M3 10a9 9 0 1 1 1.4 7"/></svg>
+          Pradėti iš naujo
+        </button>
+      </div>
+      <div class="cart-lines">
+        <div class="cart-line" data-line="coffee">
+          <span class="cart-photo coffee" aria-hidden="true"></span>
+          <div class="cart-name"><span>Kava „House Blend“</span><small>Kavos pupelės · 250 g</small></div>
+          <button type="button" data-remove aria-label="Pašalinti · Kava „House Blend“">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 5h18M9 5V2h6v3M5 5l1 16h12l1-16M10 9v8m4-8v8"/></svg>
+          </button>
+          <div class="cart-quantity">
+            <button type="button" data-minus aria-label="Sumažinti kiekį · Kava „House Blend“">−</button>
+            <span data-qty>1</span>
+            <button type="button" data-plus aria-label="Padidinti kiekį · Kava „House Blend“">+</button>
+          </div>
+          <span class="cart-price"><del hidden></del> <span data-line-price>22,00 USD</span></span>
+        </div>
+        <div class="cart-line" data-line="filters" hidden>
+          <span class="cart-photo filters" aria-hidden="true"></span>
+          <div class="cart-name"><span>Popieriniai kavos filtrai</span><small>100 vnt.</small></div>
+          <button type="button" data-remove aria-label="Pašalinti · Popieriniai kavos filtrai">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 5h18M9 5V2h6v3M5 5l1 16h12l1-16M10 9v8m4-8v8"/></svg>
+          </button>
+          <div class="cart-quantity">
+            <button type="button" data-minus aria-label="Sumažinti kiekį · Popieriniai kavos filtrai">−</button>
+            <span data-qty>1</span>
+            <button type="button" data-plus aria-label="Padidinti kiekį · Popieriniai kavos filtrai">+</button>
+          </div>
+          <span class="cart-price"><del hidden></del> <span data-line-price>22,00 USD</span></span>
+        </div>
+        <p data-empty hidden>Krepšelis tuščias.</p>
+      </div>
+      <article class="sc-offer">
+        <div class="sc-heading">
+          <p class="sc-eyebrow">Dar šis tas prie kavos</p>
+          <h3 class="sc-title">Ar turi kavos filtrų?</h3>
+          <p class="sc-body">Pakuotėje – 100 popierinių filtrų lašelinei kavavirei.</p>
+        </div>
+        <div class="sc-product">
+          <span class="cart-photo sc-image filters" aria-hidden="true"></span>
+          <div class="sc-product-detail">
+            <strong class="sc-product-name">Popieriniai kavos filtrai</strong>
+            <div class="sc-prices"><strong>8,00 USD</strong><del hidden></del></div>
+            <div class="sc-actions">
+              <button type="button" class="sc-add" data-add>Pridėti filtrų</button>
+              <button type="button" class="sc-dismiss" data-dismiss>Ne, ačiū</button>
+            </div>
+          </div>
+        </div>
+        <p class="sc-notice">Pristatymo sąlygas galėsi peržiūrėti atsiskaitydamas.</p>
+      </article>
+      <div role="status" aria-atomic="true">
+        <p data-feedback></p>
+        <p class="cart-total">Preliminari suma <strong data-total>22,00 USD</strong></p>
+      </div>
+      <button type="button" data-checkout>Atsiskaitymo peržiūra · „Pro“</button>
+      <button type="button" data-back hidden>Grįžti į krepšelį</button>
+      <noscript>Įjunk „JavaScript“, kad išbandytum pasiūlymus.</noscript>
       <p class="demo-note">Naudojami pavyzdiniai duomenys. Parduotuvė nesikeičia, mokėjimų nėra.</p>
     </section>
   </div>
   <section id="setup" aria-labelledby="steps-title">
     <h2 id="steps-title">Kaip pradėti</h2>
-    <ol class="app-steps"><li>Pasirink „Wix Stores“ prekę ir tinkamą priedą.</li><li>Įdėk pasiūlymo valdiklį ir aktyvuok pasiūlymą.</li><li>Viešoje parduotuvėje įdėk pradinę prekę ir patikrink jos pasiūlymą šoniniame krepšelyje.</li></ol>
+    <ol class="app-steps"><li>Pasirink, kada rodyti pasiūlymą ir ką siūlyti – susijusią prekę, papildomą vienetą ar prekę pasiekus nustatytą sumą.</li><li>Įdėk pasiūlymo valdiklį ir aktyvuok pasiūlymą.</li><li>Parduotuvėje įsidėk tiek prekių, kad galiotų pasiūlymas, ir patikrink jį šoniniame krepšelyje.</li></ol>
   </section>
   <section id="plans" aria-labelledby="plan-title">
     <h2 id="plan-title">Planų limitai</h2>

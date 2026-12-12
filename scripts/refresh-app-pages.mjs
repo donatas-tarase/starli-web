@@ -1,3 +1,4 @@
+import { cartMarkup } from './cart-demo.mjs';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import assert from 'node:assert/strict';
@@ -126,20 +127,6 @@ function replaceBlock(page, name, body) {
 
 function demoMarkup(slug, lt) {
   const local = (en, lithuanian) => lt ? lithuanian : en;
-  if (slug === 'smart-cart-upsell') return `
-    <div class="app-demo" data-cart-demo>
-      <p>${local('Coffee · $22', 'Kava · 22 USD')}</p>
-      <div class="app-demo-row" data-filters hidden>${local('Coffee filters · $8', 'Kavos filtrai · 8 USD')}
-        <button type="button">${local('Remove filters', 'Pašalinti filtrus')}</button></div>
-      <p role="status">${local('Total', 'Iš viso')} <strong data-total>${local('$22', '22 USD')}</strong></p>
-      <div class="app-demo-row">
-        <button type="button" data-add>${local('Add coffee filters · $8', 'Pridėti kavos filtrų · 8 USD')}</button>
-        <button type="button" data-dismiss>${local('Dismiss offer', 'Atmesti pasiūlymą')}</button>
-        <button type="button" data-reset>${local('Reset cart', 'Pradėti iš naujo')}</button>
-      </div>
-      <details><summary>${local('Checkout offer · Pro', 'Pasiūlymas atsiskaitant · „Pro“')}</summary>
-        <p>${local('Sample checkout: Coffee $22. Add coffee filters for $8 before paying. The final total would be $30.', 'Atsiskaitymo pavyzdys. Kava kainuoja 22 USD. Pridėjus filtrų už 8 USD, galutinė suma būtų 30 USD.')}</p></details>
-    </div>`;
   if (slug === 'search-filter') return `
     <div class="app-demo" data-search-demo>
       <p>${local('Search for “hoodie”, then enable the sample Pro synonym and search again.', 'Ieškok „hoodie“, tada įjunk pavyzdinį „Pro“ sinonimą ir pakartok paiešką.')}</p>
@@ -200,6 +187,7 @@ function renderProduct(slug, app, lang, index, header, footer) {
   if (app.demo.startsWith('/')) return renderAlias(slug, app, lang);
   const lt = lang === 'lt';
   const t = (en, lithuanian) => lt ? lithuanian : en;
+  const cart = slug === 'smart-cart-upsell';
   const copy = app[lang];
   const path = appPath(slug, lang);
   const alternateEn = base + appPath(slug, 'en');
@@ -241,7 +229,8 @@ function renderProduct(slug, app, lang, index, header, footer) {
   <link rel="stylesheet" href="/labs/narrative.css">
   <link rel="stylesheet" href="${versioned('labs/apps.css')}">
   <script src="/labs/portfolio.js" defer></script>
-  <script src="/labs/apps-demo.js" defer></script>
+  ${cart ? `<link rel="stylesheet" href="${versioned('labs/cart-demo.css')}">
+  <script src="${versioned('labs/cart-demo.js')}" defer></script>` : '<script src="/labs/apps-demo.js" defer></script>'}
 </head>
 <body>
 <a class="skip" href="#main">${t('Skip to content','Pereiti prie turinio')}</a>
@@ -254,9 +243,9 @@ ${header.replace(/<div class="language"[^>]*>.*?<\/div>/s, `<div class="language
       <p>${escape(copy.summary)}</p>
       ${link(app.wix,t('Get it on Wix','Įdiegti per „Wix“'), ' class="button primary-contact"')}
     </div>
-    <section id="demo" aria-labelledby="demo-title">
+    <section id="demo" aria-labelledby="demo-title"${cart ? ' data-cart-demo' : ''}>${cart ? cartMarkup(t) : `
       <h2 id="demo-title">${escape(copy.action)}</h2>
-      ${demoMarkup(slug, lt).trim()}
+      ${demoMarkup(slug, lt).trim()}`}
       <p class="demo-note">${t('Sample data only. No purchases or store changes.', 'Naudojami pavyzdiniai duomenys. Parduotuvė nesikeičia, mokėjimų nėra.')}</p>
     </section>
   </div>
