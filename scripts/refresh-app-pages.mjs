@@ -198,7 +198,10 @@ ${copy.deliveryChecks.map(([name, result]) => `        <tr><th scope="row">${esc
   <meta name="description" content="${escape(copy.summary)}">
   <meta property="og:description" content="${escape(copy.summary)}">
   <meta property="og:title" content="${escape(app.name)} | Starli Labs">
-  <meta property="og:image" content="${base}${app.image}">
+  <meta property="og:image" content="${base}/labs/assets/app-studio/${slug}-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:url" content="${base}${path}">
   <link rel="canonical" href="${base}${path}">
   <link rel="alternate" hreflang="en" href="${alternateEn}">
@@ -224,7 +227,7 @@ ${header.replace(/<div class="language"[^>]*>.*?<\/div>/s, `<div class="language
       <p>${escape(copy.summary)}</p>
       <div class="app-actions">${link(app.demo, copy.action, ' class="button primary-contact"')} ${link(app.wix,t('Get it on Wix','Įdiegti per „Wix“'))}</div>
     </div>
-    <img src="${app.image}" alt="" decoding="async">
+    <img src="${app.image}" width="1200" height="900" alt="" fetchpriority="high">
   </section>
   <section id="demo" aria-labelledby="demo-title">
     <h2 id="demo-title">${escape(copy.action)}</h2>
@@ -268,6 +271,7 @@ for (const [index, lang] of ['en', 'lt'].entries()) {
   const footer = page.match(/<footer class="footer">.*?<\/footer>/s)[0];
   const cards = entries.map(([slug, app]) => `
     <article class="apps-card">
+      <a class="app-thumbnail" href="${appPath(slug, lang)}" aria-label="${escape(app.name)}"><img src="${app.image}" width="1200" height="900" loading="lazy" alt=""></a>
       <h3>${link(appPath(slug, lang), app.name)}</h3>
       <p>${escape(app[lang].summary)}</p>
       <div class="apps-card-links">

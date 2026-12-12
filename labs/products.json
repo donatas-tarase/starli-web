@@ -5,7 +5,7 @@
     "support": "support@starli.app",
     "checked": "2026-12-12",
     "demo": "/digital-downloads-demo.html#feature-pdf",
-    "image": "/assets/downloads-demo/pdf-stamp.jpg",
+    "image": "/labs/assets/app-studio/digital-downloads.webp",
     "plans": {
       "Free": [
         "1 product · 5 orders/month · 500 MB. Up to 5 downloads per order within 30 days of payment.",
@@ -75,7 +75,7 @@
     "support": "support@starli.app",
     "checked": "2026-12-12",
     "demo": "/create-your-own-box-demo.html#build",
-    "image": "/assets/box-demo/shopper-choices.webp",
+    "image": "/labs/assets/app-studio/create-your-own-box.webp",
     "plans": {
       "Free": [
         "1 active box · 1 step · up to 10 choices.",
@@ -97,7 +97,7 @@
       ],
       "faq": [
         "Which widget should I add?",
-        "The standalone Create Your Own Bundle widget gives shoppers a separate box builder. Linked Bundle belongs on a Wix Stores product page. If a box requires choices, test every Wix purchase button before selling it."
+        "The standalone Bundle Builder widget gives shoppers a separate box builder. Linked Bundle belongs on a Wix Stores product page. If a box requires choices, test every Wix purchase button before selling it."
       ],
       "orderFaq": [
         "What will I see in a Wix order?",
@@ -119,7 +119,7 @@
       ],
       "faq": [
         "Kurį valdiklį įdėti?",
-        "„Create Your Own Bundle“ valdiklis skirtas atskiram dėžučių rinkiniui, o „Linked Bundle“ – „Wix Stores“ prekės puslapiui. Jei pasirinkimai privalomi, prieš parduodamas išbandyk visus „Wix“ pirkimo mygtukus."
+        "„Bundle Builder“ valdiklis skirtas atskiram dėžučių rinkiniui, o „Linked Bundle“ – „Wix Stores“ prekės puslapiui. Jei pasirinkimai privalomi, prieš parduodamas išbandyk visus „Wix“ pirkimo mygtukus."
       ],
       "orderFaq": [
         "Ką matysiu „Wix“ užsakyme?",
@@ -137,7 +137,7 @@
     "support": "support@starli.app",
     "checked": "2026-12-12",
     "demo": "#demo",
-    "image": "/labs/assets/smart-cart-example.jpg",
+    "image": "/labs/assets/app-studio/smart-cart-upsell.webp",
     "plans": {
       "Free": [
         "1 saved offer, including a draft. Recommend a complementary item at catalog price in the side cart and track views and adds.",
@@ -183,7 +183,7 @@
     "support": "searchandfilter@starli.app",
     "checked": "2026-12-12",
     "demo": "#demo",
-    "image": "/labs/assets/search-1.png",
+    "image": "/labs/assets/app-studio/search-filter.webp",
     "plans": {
       "Free": [
         "Unlimited shopper searches across up to 20 products, with up to 3 filters.",
@@ -237,7 +237,7 @@
     "support": "support@starli.app",
     "checked": "2026-12-12",
     "demo": "#demo",
-    "image": "/labs/assets/workflow-market-2.png",
+    "image": "/labs/assets/app-studio/workflow-automation.webp",
     "plans": {
       "Free": [
         "1 active workflow and 10 triggers/month.",

@@ -1,0 +1,67 @@
+/* Scoped to the two interactive demos and the original Downloads landing page.
+   Controls inside both real product previews keep their native styling. */
+:is(.delivery-page,.box-demo-page,.dd-page) {
+  --paper: #fffdf6;
+  --ink: #111;
+  --accent: #31ec56;
+  --stamp: 5px 5px var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+}
+:is(.delivery-page,.box-demo-page,.dd-page) :is(.site-header,.box-site-header) { background:var(--paper); border-bottom:2px solid var(--ink); }
+.delivery-page { --forest:#151515; --forest-deep:#111; --moss:#303030; --muted:#414141; --card:var(--paper); }
+.delivery-page .product-hero,.dd-page .dd-hero,.box-demo-page .box-hero {
+  border-bottom:2px solid var(--ink);
+  background-color:#ded4ff;
+  background-image:radial-gradient(#0002 .9px, transparent 1px);
+  background-size:13px 13px;
+  color:var(--ink);
+  padding-block:clamp(36px,5vw,80px);
+}
+.box-demo-page .box-hero { background-color:#ffcfaf; }
+.box-demo-page .box-hero-copy :is(h1+p,.box-hero-note),.dd-page .dd-hero-copy :is(.dd-note,.dd-lead,.dd-quiet-link) { color:#222; }
+.box-demo-page .box-hero :is(.box-hero-link,.box-button):focus-visible { outline-color:#111; }
+:is(.box-demo-page,.dd-page) :is(.box-app-id,.dd-app-id) { display:inline-flex; padding:6px 12px 6px 6px; border:2px solid var(--ink); background:var(--paper); }
+.box-demo-page .box-hero-copy { margin-top:0; }
+.dd-page .dd-hero-copy h1,.box-demo-page .box-hero-copy h1,.delivery-page .hero-copy h1 {
+  font-size:clamp(2.32rem,4.5vw,4.45rem); text-wrap:balance; letter-spacing:-.061em;
+  line-height:1.02; overflow-wrap:normal;
+}
+.delivery-page .hero-copy h1 { font-size:clamp(2.2rem,4.1vw,4rem); }
+.delivery-page :is(.showcase-copy h2,.section-heading h2) { letter-spacing:-.045em; }
+.delivery-page .delivery-links { display:flex; flex-wrap:wrap; gap:6px 18px; margin:23px 0; font-weight:700; text-underline-offset:4px; }
+.delivery-page .delivery-links a:hover { text-decoration-thickness:3px; }
+.delivery-page .image-card,.box-demo-page .box-storefront,.dd-page .dd-lab,.dd-page .dd-panel,
+.dd-page .dd-card,.box-demo-page :is(.box-lever,.box-review,.box-plan),.delivery-page .feature-pill {
+  border:2px solid var(--ink); border-radius:3px; box-shadow:var(--stamp);
+}
+.delivery-page .image-card img { display:block; }
+.delivery-page .section-soft,.box-demo-page .box-soft,.dd-page .dd-wash { background:#f2f0e8; }
+.delivery-page .pill-icon { color:var(--ink); background:#b6f693; border:1px solid var(--ink); }
+.delivery-page .button,.dd-page .button,.box-demo-page :is(.box-site-nav,.box-hero-copy,.box-end) .box-button {
+  border:2px solid var(--ink); border-radius:2px; background:var(--paper); color:var(--ink); box-shadow:3px 3px var(--ink);
+  min-height:44px;
+}
+.delivery-page .button.button-primary,.dd-page .button.button-primary,.box-demo-page :is(.box-site-nav,.box-hero-copy) .box-button {
+  background:var(--accent);color:var(--ink);border-color:var(--ink);
+}
+.delivery-page .button:hover,.dd-page .button:hover,.box-demo-page :is(.box-site-nav,.box-hero-copy,.box-end) .box-button:hover { background:#ff96c9; color:var(--ink); }
+.box-demo-page .box-lever > img { display:block; width:100%; height:auto; margin-bottom:22px; border:1.5px solid var(--ink); }
+.box-demo-page .box-gallery { gap:24px; margin-top:38px; }
+.box-demo-page .box-gallery a { border:2px solid var(--ink); border-radius:0; box-shadow:var(--stamp); }
+.box-demo-page .box-gallery figcaption { margin-top:17px; color:var(--ink); font-weight:700; font-size:1rem; }
+.dd-page .dd-panel-visual { background:#c9b7ff; padding:clamp(16px,3vw,40px); }
+.dd-page #demo-panel-1 .dd-panel-visual { background:#9fdbff; }
+.dd-page #demo-panel-2 .dd-panel-visual { background:#b6f693; }
+.dd-page #demo-panel-3 .dd-panel-visual { background:#ffda4f; }
+.dd-page #demo-panel-4 .dd-panel-visual { background:#ff96c9; }
+.dd-page .dd-panel-visual .dd-thumb { border:2px solid #111; border-radius:2px; box-shadow:4px 4px #111; }
+.dd-page .dd-panel-visual .dd-thumb:hover { outline:3px solid white; }
+@media (min-width:901px) {
+  .delivery-page .hero-grid.wide-visual { grid-template-columns:minmax(0,1fr) minmax(0,1.06fr); }
+}
+@media (max-width:600px) {
+  .delivery-page,.box-demo-page,.dd-page { --stamp:3px 3px var(--ink); }
+  .delivery-page .hero-copy h1,.dd-page .dd-hero-copy h1,.box-demo-page .box-hero-copy h1 { font-size:clamp(2rem,10.2vw,3.5rem); }
+  .delivery-page .delivery-links { flex-direction:column; }
+}
