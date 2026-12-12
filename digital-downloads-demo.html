@@ -17,12 +17,16 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="/assets/downloads-demo/demo.css">
+  <link rel="stylesheet" href="/assets/downloads-demo/demo.css?v=c4dba01c">
   <script src="/assets/downloads-demo/demo.js" defer></script>
-  <link rel="stylesheet" href="/labs/app-showcase.css">
+  <link rel="stylesheet" href="/labs/app-showcase.css?v=bbcce69e">
+  <link rel="alternate" hreflang="en" href="https://starli.app/digital-downloads-demo.html">
+  <link rel="alternate" hreflang="lt" href="https://starli.app/digital-downloads-demo.html?lang=lt">
+  <link rel="alternate" hreflang="x-default" href="https://starli.app/digital-downloads-demo.html">
+  <script src="/labs/demo-page.js?v=95db9670" defer></script>
 </head>
 <body class="dd-page">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-lt="Pereiti prie turinio">Skip to content</a>
   <header class="site-header dd-header">
     <div class="container nav-wrap">
       <a href="/" class="brand">
@@ -30,13 +34,12 @@
         <span>Starli Labs</span>
       </a>
       <nav class="dd-nav" aria-label="Demo navigation">
-        <a href="#demo">Try features</a>
-        <a href="#buyer-journey">Buyer experience</a>
-        <a href="#plans">Plans</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
+        <a href="#demo" data-lt="Išbandyti">Try features</a>
+        <a href="#setup" data-lt="Diegimas">Store setup</a>
+        <a href="#plans" data-lt="Planai">Plans</a>
+        <a href="#faq" data-lt="DUK">FAQ</a>
       </nav>
-      <a class="button button-primary dd-header-cta" href="https://www.wix.com/app-market/digital-downloads">Get it on Wix</a>
+      <a class="button button-primary dd-header-cta" href="https://www.wix.com/app-market/digital-downloads" data-lt="Įdiegti per „Wix“">Get it on Wix</a>
     </div>
   </header>
 
@@ -45,16 +48,15 @@
       <div class="dd-shell dd-hero-grid">
         <div class="dd-hero-copy">
           <p class="dd-app-id"><img src="/assets/downloads-demo/app-icon.png" alt="" width="38" height="38">Digital Downloads PDF+</p>
-          <h1>Sell digital files on your terms.</h1>
-          <p class="dd-lead">Set how often buyers can download and when access ends. Send emails that look like your store, and put the buyer’s details on every PDF you deliver.</p>
+          <h1 data-lt="Parduok PDF. Pasirink, kaip pirkėjai jį skaitys.">Sell digital files on your terms.</h1>
+          <p class="dd-lead" data-lt="Pristatyk failus po apmokėjimo. Nustatyk atsisiuntimo taisykles arba su „Pro“ leisk pirkėjams skaityti pažymėtą PDF naršyklėje.">Deliver files after payment. Set download rules or let buyers read a personalized PDF online with Pro.</p>
           <div class="dd-actions">
-            <a class="button button-primary" href="https://www.wix.com/app-market/digital-downloads">Get it on Wix</a>
-            <a class="dd-quiet-link" href="#demo">Try the features ↓</a>
+            <a class="button" href="#feature-pdf" data-lt="Atverti PDF pavyzdį ↓">View a sample PDF ↓</a>
           </div>
-          <p class="dd-note">Free plan available · Requires Wix Stores</p>
+          <p class="dd-note" data-lt="Yra nemokamas planas · Reikia „Wix Stores“">Free plan available · Requires Wix Stores</p>
         </div>
 
-        <div id="demo" class="dd-lab" data-lab>
+        <div id="demo" lang="en" class="dd-lab" data-lab>
           <header class="dd-lab-header">
             <div>
               <h2>Try it with a sample order</h2>
@@ -177,25 +179,28 @@
 
     <section id="buyer-journey" class="dd-section dd-wash">
       <div class="dd-shell" data-walkthrough>
-        <div class="dd-section-head">
-          <h2 id="walkthrough-title">See what your buyers receive</h2>
-          <p>Follow a paid test order from the actual Wix app to the buyer’s inbox and download page. Open any screenshot to see it at full size.</p>
+        <div id="setup" class="dd-section-head">
+          <h2 id="walkthrough-title" data-lt="Pristatymas per tris žingsnius">Set up file delivery in three steps</h2>
+<!-- BEGIN DEMO STEPS -->
+          <ol><li data-lt="Susiek failus su „Wix Stores“ preke arba jos variantu.">Attach files to a product or variant in Wix Stores.</li><li data-lt="Pasirink pristatymo režimą ir prieigos taisykles.">Choose the delivery mode and access rules.</li><li data-lt="Apmokėjęs pirkėjas gaus privačią nuorodą.">After payment, the buyer receives a private link.</li></ol>
+<!-- END DEMO STEPS -->
+          <p data-lt="Peržiūrėk bandomąjį užsakymą nuo programėlės lango iki pirkėjo laiško. Paspausk ekrano nuotrauką, kad ją padidintum.">Follow a paid test order from the actual Wix app to the buyer’s inbox and download page. Open any screenshot to see it at full size.</p>
         </div>
         <div class="dd-tablist" role="tablist" aria-labelledby="walkthrough-title" hidden>
-          <button class="dd-tab" type="button" id="demo-tab-0" role="tab" aria-controls="demo-panel-0" aria-selected="false">Wix dashboard</button>
-          <button class="dd-tab" type="button" id="demo-tab-1" role="tab" aria-controls="demo-panel-1" aria-selected="false">Buyer email</button>
-          <button class="dd-tab" type="button" id="demo-tab-2" role="tab" aria-controls="demo-panel-2" aria-selected="false">Download page</button>
-          <button class="dd-tab" type="button" id="demo-tab-3" role="tab" aria-controls="demo-panel-3" aria-selected="false">PDF stamp</button>
-          <button class="dd-tab" type="button" id="demo-tab-4" role="tab" aria-controls="demo-panel-4" aria-selected="false">Email settings</button>
+          <button class="dd-tab" type="button" id="demo-tab-0" role="tab" aria-controls="demo-panel-0" aria-selected="false" data-lt="„Wix“ skydelis">Wix dashboard</button>
+          <button class="dd-tab" type="button" id="demo-tab-1" role="tab" aria-controls="demo-panel-1" aria-selected="false" data-lt="Pirkėjo laiškas">Buyer email</button>
+          <button class="dd-tab" type="button" id="demo-tab-2" role="tab" aria-controls="demo-panel-2" aria-selected="false" data-lt="Atsisiuntimo puslapis">Download page</button>
+          <button class="dd-tab" type="button" id="demo-tab-3" role="tab" aria-controls="demo-panel-3" aria-selected="false" data-lt="PDF žyma">PDF stamp</button>
+          <button class="dd-tab" type="button" id="demo-tab-4" role="tab" aria-controls="demo-panel-4" aria-selected="false" data-lt="Laiškų nustatymai">Email settings</button>
         </div>
         <article id="demo-panel-0" class="dd-panel">
           <figure class="dd-panel-visual">
             <a class="dd-thumb" href="/assets/downloads-demo/dashboard.jpg" aria-label="Open full-size screenshot · Wix dashboard"><img src="/assets/downloads-demo/dashboard.jpg" alt="Digital Downloads Products table showing a test product marked Ready, with four files attached" width="1770" height="731" decoding="async" loading="lazy"></a>
           </figure>
           <div class="dd-panel-copy">
-            <h3>Link files to a Wix product</h3>
-            <p>Attach files to a product or its variants. The Products screen shows what is ready for delivery, which files are linked and which version is active.</p>
-            <button class="dd-text-button" type="button" data-step="1" hidden>See the buyer email →</button>
+            <h3 data-lt="Susiek failus su „Wix“ preke">Link files to a Wix product</h3>
+            <p data-lt="Pridėk failus prie prekės arba jos variantų. Prekių sąraše matysi, ką jau galima pristatyti, kurie failai susieti ir kokia jų versija aktyvi.">Attach files to a product or its variants. The Products screen shows what is ready for delivery, which files are linked and which version is active.</p>
+            <button class="dd-text-button" type="button" data-step="1" hidden data-lt="Pirkėjo laiškas →">See the buyer email →</button>
           </div>
         </article>
         <article id="demo-panel-1" class="dd-panel">
@@ -203,9 +208,9 @@
             <a class="dd-thumb" href="/assets/downloads-demo/buyer-email.jpg" aria-label="Open full-size screenshot · Buyer email"><img src="/assets/downloads-demo/buyer-email.jpg" alt="Actual delivery email in Gmail with a Download files button, downloads remaining and expiry date" width="628" height="582" decoding="async" loading="lazy"></a>
           </figure>
           <div class="dd-panel-copy">
-            <h3>Send a link after payment</h3>
-            <p>The buyer receives an email with a private link to their files. The email can show the download allowance and when access expires.</p>
-            <button class="dd-text-button" type="button" data-step="2" hidden>Open the buyer’s download view →</button>
+            <h3 data-lt="Po apmokėjimo išsiųsk nuorodą">Send a link after payment</h3>
+            <p data-lt="Pirkėjas el. paštu gaus privačią nuorodą į failus. Laiške gali nurodyti galimų atsisiuntimų skaičių ir prieigos galiojimą.">The buyer receives an email with a private link to their files. The email can show the download allowance and when access expires.</p>
+            <button class="dd-text-button" type="button" data-step="2" hidden data-lt="Atsisiuntimo puslapis →">Open the buyer’s download view →</button>
           </div>
         </article>
         <article id="demo-panel-2" class="dd-panel">
@@ -213,9 +218,9 @@
             <a class="dd-thumb" href="/assets/downloads-demo/download-page.jpg" aria-label="Open full-size screenshot · Download page"><img src="/assets/downloads-demo/download-page.jpg" alt="Buyer download page listing purchased test files, remaining downloads, expiry and support instructions" width="1089" height="841" decoding="async" loading="lazy"></a>
           </figure>
           <div class="dd-panel-copy">
-            <h3>Give buyers one place to find their files</h3>
-            <p>The link opens the buyer’s download page. They can get the purchased files and see any remaining downloads, expiry and how to ask for help.</p>
-            <button class="dd-text-button" type="button" data-step="3" hidden>See a stamped PDF →</button>
+            <h3 data-lt="Visi pirkinio failai vienoje vietoje">Give buyers one place to find their files</h3>
+            <p data-lt="Nuoroda atveria atsisiuntimo puslapį. Čia pirkėjas randa failus, prieigos galiojimą, likusį atsisiuntimų skaičių ir informaciją, kaip gauti pagalbą.">The link opens the buyer’s download page. They can get the purchased files and see any remaining downloads, expiry and how to ask for help.</p>
+            <button class="dd-text-button" type="button" data-step="3" hidden data-lt="Pažymėto PDF pavyzdys →">See a stamped PDF →</button>
           </div>
         </article>
         <article id="demo-panel-3" class="dd-panel">
@@ -223,9 +228,9 @@
             <a class="dd-thumb" href="/assets/downloads-demo/pdf-stamp.jpg" aria-label="Open full-size screenshot · PDF stamp"><img src="/assets/downloads-demo/pdf-stamp.jpg" alt="Sample studio guide with a diagonal stamp showing a synthetic buyer email and order number" width="720" height="920" decoding="async" loading="lazy" class="dd-pdf"></a>
           </figure>
           <div class="dd-panel-copy">
-            <h3>Personalize a PDF download with Pro</h3>
-            <p>Add details such as buyer name, email or order number to a PDF. This English test file shows a diagonal stamp applied by the app. The downloadable sample also shows top and bottom placement.</p>
-            <a class="dd-text-button" href="/assets/downloads-demo/stamped-samples.pdf" download>Download all three versions ↓</a>
+            <h3 data-lt="Su „Pro“ pridėk asmeninę PDF žymą">Personalize a PDF download with Pro</h3>
+            <p data-lt="Galima įrašyti pirkėjo vardą, el. paštą ar užsakymo numerį. Pavyzdyje žyma įstriža. Atsisiuntęs failą pamatysi ir žymas viršuje bei apačioje.">Add details such as buyer name, email or order number to a PDF. This English test file shows a diagonal stamp applied by the app. The downloadable sample also shows top and bottom placement.</p>
+            <a class="dd-text-button" href="/assets/downloads-demo/stamped-samples.pdf" download data-lt="Atsisiųsti visus tris pavyzdžius ↓">Download all three versions ↓</a>
           </div>
         </article>
         <article id="demo-panel-4" class="dd-panel">
@@ -233,8 +238,8 @@
             <a class="dd-thumb" href="/assets/downloads-demo/email-settings.jpg" aria-label="Open full-size screenshot · Emails settings"><img src="/assets/downloads-demo/email-settings.jpg" alt="The actual Wix app Emails screen showing Download ready enabled, Growth branding, and Pro reminder and design features" width="1114" height="669" decoding="async" loading="lazy"></a>
           </figure>
           <div class="dd-panel-copy">
-            <h3>See how the email options are organized</h3>
-            <p>Growth adds branding to the download-ready email. Pro unlocks the expiry reminder, product version update and never-downloaded reminder, plus content, design and timing controls.</p>
+            <h3 data-lt="Laiškų nustatymai">See how the email options are organized</h3>
+            <p data-lt="Su „Growth“ galima pritaikyti laiško apie paruoštą atsisiuntimą išvaizdą. „Pro“ taip pat siūlo priminimus apie besibaigiančią prieigą ar neatsiųstus failus, versijų naujienas, turinio, dizaino ir laiko nustatymus.">Growth adds branding to the download-ready email. Pro unlocks the expiry reminder, product version update and never-downloaded reminder, plus content, design and timing controls.</p>
           </div>
         </article>
       </div>
@@ -242,48 +247,62 @@
 
     <section id="plans" class="dd-section">
       <div class="dd-shell">
-        <div class="dd-section-head"><h2>Compare Free, Growth and Pro</h2></div>
-        <p class="dd-source"><a href="/labs/digital-downloads.html#plans">Compare Free, Growth and Pro →</a> · <a href="https://www.wix.com/app-market/digital-downloads">See current pricing on Wix →</a></p>
+<!-- BEGIN DEMO PLANS -->
+        <div class="dd-section-head"><h2 data-lt="Planų limitai">Plan limits</h2></div>
+        <div class="dd-card-grid">
+          <article class="dd-card"><h3>Free</h3><p data-lt="1 prekė, 5 užsakymai per mėnesį ir 500 MB. Iki 5 atsisiuntimų vienam užsakymui per 30 dienų nuo apmokėjimo.">1 product · 5 orders/month · 500 MB. Up to 5 downloads per order within 30 days of payment.</p></article>
+          <article class="dd-card"><h3>Growth</h3><p data-lt="15 prekių, 100 užsakymų per mėnesį ir 2 GB. Nustatyk atsisiuntimų limitą, galiojimo laiką ir valdyk prieigą.">15 products · 100 orders/month · 2 GB. Set custom limits and expiry and manage access.</p></article>
+          <article class="dd-card"><h3>Pro</h3><p data-lt="Neribojamas prekių ir užsakymų skaičius bei saugykla. PDF peržiūra naršyklėje, PDF žymos, failų versijos ir atnaujinimai ankstesniems pirkėjams.">Unlimited products, orders and storage. Online PDF viewing, PDF stamping, file versions and updates for previous buyers.</p></article>
+        </div>
+        <p class="dd-source"><a href="https://www.wix.com/app-market/digital-downloads" data-lt="Žiūrėti dabartines kainas „Wix“ ↗">See current pricing on Wix ↗</a></p>
+<!-- END DEMO PLANS -->
       </div>
     </section>
 
     <section id="reviews" class="dd-section dd-wash">
       <div class="dd-shell">
-        <div class="dd-section-head"><h2>What Wix merchants say</h2></div>
+        <div class="dd-section-head"><h2 data-lt="Prekybininkų atsiliepimai">What Wix merchants say</h2></div>
         <div class="dd-card-grid">
-          <article class="dd-card"><div class="dd-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Has been a wonderful way to deliver my PDFs to customers.”</blockquote><cite>Ramuelrodri</cite></article>
-          <article class="dd-card"><div class="dd-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Thank you for making it easy to resolve the issue!”</blockquote><cite>Info7296753 · Translated from French</cite></article>
-          <article class="dd-card"><div class="dd-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Perfect for digital downloads”</blockquote><cite>Miglegoroskinaite</cite></article>
+          <article class="dd-card"><div class="dd-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote lang="en">“Has been a wonderful way to deliver my PDFs to customers.”</blockquote><cite>Ramuelrodri</cite></article>
+          <article class="dd-card"><div class="dd-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote lang="en">“Thank you for making it easy to resolve the issue!”</blockquote><cite>Info7296753 · Translated from French</cite></article>
+          <article class="dd-card"><div class="dd-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote lang="en">“Perfect for digital downloads”</blockquote><cite>Miglegoroskinaite</cite></article>
         </div>
-        <p class="dd-source"><a href="https://www.wix.com/app-market/digital-downloads">Read all reviews on Wix App Market →</a></p>
+        <p class="dd-source"><a href="https://www.wix.com/app-market/digital-downloads" data-lt="Visi atsiliepimai „Wix“ ↗">Read all reviews on Wix App Market →</a></p>
       </div>
     </section>
 
     <section id="faq" class="dd-section">
       <div class="dd-shell dd-faq">
-        <div class="dd-section-head"><h2>Frequently asked questions</h2></div>
-        <details><summary>How do I install the app?</summary><p>Open Digital Downloads PDF+ in Wix App Market and add it to a site with Wix Stores. Then open the app in your Wix dashboard and connect files to a product or variant.</p></details>
-        <details><summary>Can variants use different files?</summary><p>Yes. Attach the files to the specific variant so the buyer receives the version they purchased. Variants of a connected product count within that product’s plan allowance.</p></details>
-        <details><summary>What does a buyer receive after paying?</summary><p>For a product set to deliver immediately, the buyer receives a private download link by email after payment. The link opens a page with the purchased files and any applicable access limits. Pro can also schedule delivery.</p></details>
-        <details><summary>Should I resend the link or change access?</summary><p>Resend the link when a customer needs the email again and their access is still valid. If the link has expired or the download limit is reached, check the order and access rules first. Growth and Pro can revoke or restore access.</p></details>
-        <details><summary>How do limits, expiry and refunds affect access?</summary><p><a href="/labs/digital-downloads.html#delivery-checks">See the checked delivery and access scenarios.</a></p></details>
-        <details><summary>Does replacing a file update previous purchases?</summary><p>Existing orders can retain the version purchased. Pro provides file version history and a separate workflow for giving previous buyers access to an update.</p></details>
-        <details><summary>Can I sell larger files?</summary><p>An individual upload from your device is limited to 4 GB, and the plan’s storage allowance also applies. Pro includes Dropbox import and unlimited app storage.</p></details>
+        <div class="dd-section-head"><h2 data-lt="Dažniausi klausimai">Frequently asked questions</h2></div>
+        <details><summary data-lt="Kaip įdiegti programėlę?">How do I install the app?</summary><p data-lt="„Wix App Market“ pasirink „Digital Downloads PDF+“ ir įdiek ją svetainėje su „Wix Stores“. Tuomet „Wix“ valdymo skydelyje susiek failus su preke arba jos variantu.">Open Digital Downloads PDF+ in Wix App Market and add it to a site with Wix Stores. Then open the app in your Wix dashboard and connect files to a product or variant.</p></details>
+        <details><summary data-lt="Ar skirtingiems prekės variantams tinka skirtingi failai?">Can variants use different files?</summary><p data-lt="Taip. Susiek failus su konkrečiu variantu, kad pirkėjas gautų įsigytą versiją. Vienos prekės variantai skaičiuojami kaip viena prekė.">Yes. Attach the files to the specific variant so the buyer receives the version they purchased. Variants of a connected product count within that product’s plan allowance.</p></details>
+        <details><summary data-lt="Ką pirkėjas gauna sumokėjęs?">What does a buyer receive after paying?</summary><p data-lt="Jei nustatytas pristatymas iškart po apmokėjimo, pirkėjas el. paštu gauna privačią nuorodą į įsigytus failus ir mato prieigos limitus. Su „Pro“ pristatymą galima suplanuoti.">For a product set to deliver immediately, the buyer receives a private download link by email after payment. The link opens a page with the purchased files and any applicable access limits. Pro can also schedule delivery.</p></details>
+        <details><summary data-lt="Kada pakartoti laišką, o kada keisti prieigą?">Should I resend the link or change access?</summary><p data-lt="Jeigu prieiga dar galioja, gali pakartoti laišką. Jeigu baigėsi galiojimo laikas ar pasiektas atsisiuntimų limitas, patikrink užsakymą ir taisykles. Su „Growth“ ir „Pro“ prieigą gali atšaukti arba atkurti.">Resend the link when a customer needs the email again and their access is still valid. If the link has expired or the download limit is reached, check the order and access rules first. Growth and Pro can revoke or restore access.</p></details>
+<!-- BEGIN DEMO HELP -->
+        <details><summary data-lt="Ar peržiūra internete apsaugo nuo kopijavimo?">Does online viewing prevent copies?</summary><p data-lt="„Pro“ peržiūroje programėlė nerodo atsisiuntimo mygtuko. Pirkėjas vis tiek gali daryti ekrano kopijas. Patikrink, ar „Wix“ prekė arba kitas pristatymo kanalas atskirai nesuteikia originalaus failo.">Pro online viewing removes the app’s download button. Buyers can still take screenshots. Check whether your Wix product or another delivery channel sends the original file separately.</p></details>
+        <details id="delivery-checks">
+          <summary data-lt="Kaip limitai, galiojimas ir grąžinimai keičia prieigą?">How do limits, expiry and refunds affect access?</summary>
+          <dl>
+          <dt data-lt="Keli failai ir limitai">Multiple files and limits</dt><dd data-lt="„Wix“ bandymo užsakyme veikė PDF peržiūros ir atsisiuntimo nuorodos. Failų sąrašo atvėrimas limito nenaudojo. Nustačius du atsisiuntimus, trečias buvo užblokuotas. Limitas gali būti bendras užsakymui arba taikomas atskiram failui.">A Wix test order carried both a PDF viewing link and a download link. Opening the file list used no downloads. A two-download limit allowed two downloads and blocked the third. The limit can apply to the order or to individual files.</dd>
+          <dt data-lt="Pakartotinis laiškas">Resending the email</dt><dd data-lt="Integracijos testas patvirtino, kad pakartotinė užklausa siunčiama patikrintam pirkėjui ir bandymas įrašomas „Activity“. Pristatymo būseną tikrink atskirai.">An integration test confirmed that a resend requests delivery to the verified buyer and adds an attempt to Activity. Check the delivery status separately.</dd>
+          <dt data-lt="Galiojimas">Expiry</dt><dd data-lt="PDF peržiūra atmetė nuorodą pasibaigus galiojimui. Laikotarpis po apmokėjimo prasideda apmokėjus, o laikotarpis po pirmo atsisiuntimo – pirmą kartą atsisiuntus failą. Fiksuotas galiojimas baigiasi nustatytą dieną.">The hosted PDF viewer blocked an expired link. An after-payment window starts at payment. A first-download window starts at the first download. A fixed expiry uses the configured date.</dd>
+          <dt data-lt="Visas arba dalinis grąžinimas">Full or partial refund</dt><dd data-lt="Integracijos testai patvirtino, kad abi „Wix“ grąžinimo būsenos atšaukia programėlės prieigą prie to užsakymo failų. Grąžinimą po pirkimo viešoje „Wix“ parduotuvėje dar reikia patikrinti.">Integration tests verified that both Wix refund statuses revoke the app’s file access for the order. A refund from a live Wix checkout has yet to be verified.</dd>
+          </dl>
+        </details>
+<!-- END DEMO HELP -->
+        <details><summary data-lt="Ar pakeitus failą jis atsinaujina ir senesniuose užsakymuose?">Does replacing a file update previous purchases?</summary><p data-lt="Ankstesniems užsakymams gali likti pirkimo metu galiojusi versija. Su „Pro“ galima matyti versijų istoriją ir atskirai suteikti ankstesniems pirkėjams prieigą prie atnaujinimo.">Existing orders can retain the version purchased. Pro provides file version history and a separate workflow for giving previous buyers access to an update.</p></details>
+        <details><summary data-lt="Ar galiu parduoti didelius failus?">Can I sell larger files?</summary><p data-lt="Iš įrenginio galima įkelti iki 4 GB dydžio failą. Taip pat galioja plano saugyklos limitas. Su „Pro“ galima importuoti iš „Dropbox“, o programėlės saugykla neribojama.">An individual upload from your device is limited to 4 GB, and the plan’s storage allowance also applies. Pro includes Dropbox import and unlimited app storage.</p></details>
+        <p id="support"><span data-lt="Turi kitą klausimą?">Still have a question?</span> <a href="mailto:support@starli.app" data-lt="Parašyk pagalbos komandai">Email app support</a></p>
       </div>
-    </section>
-
-    <section class="dd-shell dd-end">
-      <h2>Ready to sell digital downloads on Wix?</h2>
-      <a class="button button-secondary" href="https://www.wix.com/app-market/digital-downloads">Get it on Wix →</a>
     </section>
   </main>
 
   <footer class="dd-shell dd-footer">
     <a href="/">Starli Labs</a>
     <nav aria-label="Legal and support">
-      <a href="/digital-downloads-privacy.html">Privacy</a>
-      <a href="/digital-downloads-terms.html">Terms</a>
-      <a href="mailto:support@starli.app">App support</a>
+      <a href="/digital-downloads-privacy.html" data-lt="Privatumas">Privacy</a>
+      <a href="/digital-downloads-terms.html" data-lt="Sąlygos">Terms</a>
+      <a data-language href="?lang=lt" data-lt="English">Lietuviškai</a>
     </nav>
   </footer>
 </body>

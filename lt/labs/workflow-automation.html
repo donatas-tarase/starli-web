@@ -20,29 +20,25 @@
   <link rel="stylesheet" href="/labs/bold.css">
   <link rel="stylesheet" href="/labs/human.css">
   <link rel="stylesheet" href="/labs/narrative.css">
-  <link rel="stylesheet" href="/labs/apps.css">
+  <link rel="stylesheet" href="/labs/apps.css?v=5da5da73">
   <script src="/labs/portfolio.js" defer></script>
   <script src="/labs/apps-demo.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Pereiti prie turinio</a>
-<header class="header"><div class="wrap nav"><a href="/lt/" class="brand"><img class="brand-star" src="/labs/assets/starli-labs-logo.png?v=2" width="38" height="38" alt="" aria-hidden="true" decoding="async">starli<span style="font-weight:400">labs.</span><small>DONATAS<br>TARASEVIČIUS</small></a><nav class="nav-links" id="navigation" aria-label="Meniu"><a href="/lt/#wix-apps">Wix programėlės</a><a href="/lt/#demos">Demonstracijos</a><a href="/lt/#app-support">Pagalba</a><a href="/lt/#services">Paslaugos</a><a href="/lt/#about">Apie mane</a></nav><div class="nav-end"><div class="language" aria-label="Kalba"><a href="/labs/workflow-automation.html" lang="en">EN</a><span>/</span><a href="/lt/labs/workflow-automation.html" lang="lt" aria-current="page">LT</a></div><a class="contact-small" href="#contact">Pasikalbėkime ↗</a><button class="menu" aria-expanded="false" aria-controls="navigation">Meniu</button></div></div></header>
+<header class="header"><div class="wrap nav"><a href="/lt/" class="brand"><img class="brand-star" src="/labs/assets/starli-labs-logo.png?v=2" width="38" height="38" alt="" aria-hidden="true" decoding="async">starli<span style="font-weight:400">labs.</span><small>DONATAS<br>TARASEVIČIUS</small></a><nav class="nav-links" id="navigation" aria-label="Meniu"><a href="/lt/#wix-apps">Visos programėlės</a><a href="#demo">Išbandyti</a><a href="#setup">Diegimas</a><a href="#plans">Planai</a><a href="#support">Pagalba</a></nav><div class="nav-end"><div class="language" aria-label="Kalba"><a href="/labs/workflow-automation.html" lang="en">EN</a><span>/</span><a href="/lt/labs/workflow-automation.html" lang="lt" aria-current="page">LT</a></div><button class="menu" aria-expanded="false" aria-controls="navigation">Meniu</button></div></div></header>
 <main id="main" class="wrap app-product">
-  <section class="app-hero">
-    <div>
+  <div class="app-hero">
+    <div class="app-intro">
       <p class="eyebrow">Workflow Automation &amp; Triggers</p>
       <h1>Kas nutinka gavus užsakymą?</h1>
       <p>Pažiūrėk, kaip užsakymo įvykiai gali sukurti užduotis ir pažymėti kontaktus. Pavyzdyje naudojama „Wix Stores“. Programėlės reikalavimuose nurodyta „Wix Stores“ ir „Wix CMS“.</p>
-      <div class="app-actions"><a href="#demo" class="button primary-contact">Paleisti bandomąjį užsakymą</a> <a href="https://www.wix.com/app-market/349bea0d-8a34-4355-a0fa-32ffef3095a4">Įdiegti per „Wix“</a></div>
+      <a href="https://www.wix.com/app-market/349bea0d-8a34-4355-a0fa-32ffef3095a4" class="button primary-contact">Įdiegti per „Wix“</a>
     </div>
-    <img src="/labs/assets/app-studio/workflow-automation.webp" width="1200" height="900" alt="" fetchpriority="high">
-  </section>
-  <section id="demo" aria-labelledby="demo-title">
-    <h2 id="demo-title">Paleisti bandomąjį užsakymą</h2>
-    <p>Demonstracijoje naudojami pavyzdiniai duomenys. Mokėjimų nėra.</p>
-
-    <div class="app-demo" data-workflow-demo>
-      <p>Trys atskiri bandomojo užsakymo Nr. 1042 įvykiai.</p>
+    <section id="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Paleisti bandomąjį užsakymą</h2>
+      <div class="app-demo" data-workflow-demo>
+      <p>Pasirink įvykį ir pažiūrėk, kas nutiks užsakymui Nr. 1042.</p>
       <label><input type="checkbox" data-matches checked> Užsakyme yra apmokėjimo taisyklėje nurodyta prekė</label>
       <div class="app-demo-row">
         <button type="button" data-event="Atlikta · Sukurta pakavimo užduotis">Užsakymas sukurtas</button>
@@ -54,8 +50,10 @@
       <p role="status">Pavyzdyje panaudota suveikimų <strong data-used>0</strong></p>
       <ul data-log aria-live="polite"></ul>
     </div>
-  </section>
-  <section aria-labelledby="steps-title">
+      <p class="demo-note">Naudojami pavyzdiniai duomenys. Parduotuvė nesikeičia, mokėjimų nėra.</p>
+    </section>
+  </div>
+  <section id="setup" aria-labelledby="steps-title">
     <h2 id="steps-title">Kaip pradėti</h2>
     <ol class="app-steps"><li>Pasirink „Wix Stores“ užsakymo įvykį.</li><li>Nurodyk sąlygas ir pasirink veiksmą.</li><li>Aktyvuok eigą ir patikrink veiksmą jos žurnale.</li></ol>
   </section>
@@ -65,10 +63,11 @@
     <p><a href="https://www.wix.com/app-market/349bea0d-8a34-4355-a0fa-32ffef3095a4">Žiūrėti dabartines kainas „Wix“</a></p>
   </section>
   <section id="support" aria-labelledby="faq-title">
-    <h2 id="faq-title">Klausimai ir pagalba</h2>
-    <details><summary>Kaip skaičiuojami suveikimai?</summary><p>Kiekvienas sąlygas atitikęs etapas gali panaudoti po vieną suveikimą. Jei atitinka visi trys užsakymo etapai, gali būti panaudoti trys suveikimai. Savo plano limitą patikrink „Wix“.</p></details>
-    <p><a href="mailto:support@starli.app">support@starli.app</a></p>
-    <a href="https://www.wix.com/app-market/349bea0d-8a34-4355-a0fa-32ffef3095a4" class="button primary-contact">Įdiegti per „Wix“</a>
+    <h2 id="faq-title">Pagalba</h2>
+    <div>
+      <details open><summary>Kaip skaičiuojami suveikimai?</summary><p>Kiekvienas sąlygas atitikęs etapas gali panaudoti po vieną suveikimą. Jei atitinka visi trys užsakymo etapai, gali būti panaudoti trys suveikimai. Savo plano limitą patikrink „Wix“.</p></details>
+      <p>Turi kitą klausimą? <a href="mailto:support@starli.app">Parašyk pagalbos komandai</a></p>
+    </div>
   </section>
 </main>
 <footer class="footer"><div class="wrap footer-inner"><span>© 2026 Starli Labs · Donatas Tarasevičius</span><div class="footer-links"><a href="/lt/labs/privacy.html">Privatumas</a><a href="/lt/labs/terms.html">Sąlygos</a><a href="#main">↑</a></div></div></footer>

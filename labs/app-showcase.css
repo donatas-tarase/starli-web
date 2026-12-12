@@ -65,3 +65,19 @@
   .delivery-page .hero-copy h1,.dd-page .dd-hero-copy h1,.box-demo-page .box-hero-copy h1 { font-size:clamp(2rem,10.2vw,3.5rem); }
   .delivery-page .delivery-links { flex-direction:column; }
 }
+
+/* Keep the two storefront examples and their help on the same page. */
+:is(.dd-page,.box-demo-page) :is(.dd-section-head,.box-section-heading) h2 {
+  font-size:clamp(1.65rem,3vw,2.35rem); line-height:1.1; letter-spacing:-.045em;
+}
+:is(.dd-page,.box-demo-page) #support { margin:24px 0 0; }
+:is(.dd-page,.box-demo-page) #support a { font-weight:700; text-underline-offset:3px; }
+:is(.dd-page,.box-demo-page) #plans article p { margin:10px 0 0; line-height:1.55; }
+:is(.dd-page,.box-demo-page) #plans h3 { font-size:1.35rem; margin:0; }
+:is(.dd-page,.box-demo-page) #plans article:first-child { background:#e7f9de; }
+:is(.dd-page,.box-demo-page) details { scroll-margin-top:24px; }
+.dd-page #delivery-checks dl { margin:0 0 18px; }
+.dd-page #delivery-checks dt { font-weight:700; }
+.dd-page #delivery-checks dd { margin:4px 0 16px; color:var(--dd-muted); max-width:70ch; }
+.dd-page #setup ol { padding-left:1.35rem; margin-block:16px 20px; }
+.dd-page #setup li + li { margin-top:6px; }

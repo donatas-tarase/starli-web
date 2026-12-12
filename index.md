@@ -5,8 +5,8 @@ Deliver digital files, build gift boxes, recommend add-ons, improve product sear
 
 ## Wix apps
 
-- [Digital Downloads PDF+](https://starli.app/labs/digital-downloads.html) — Deliver files after payment. Set download rules or let buyers read a personalized PDF online with Pro.
-- [Create Your Own Box](https://starli.app/labs/create-your-own-box.html) — Set what goes into a box and let shoppers choose their favorites. Try a box of four cookies.
+- [Digital Downloads PDF+](https://starli.app/digital-downloads-demo.html) — Deliver files after payment. Set download rules or let buyers read a personalized PDF online with Pro.
+- [Create Your Own Box](https://starli.app/create-your-own-box-demo.html#build) — Set what goes into a box and let shoppers choose their favorites. Try a box of four cookies.
 - [Smart Cart Upsell](https://starli.app/labs/smart-cart-upsell.html) — Try a side cart offer. Add one product and watch the total change.
 - [Product Search & Filter](https://starli.app/labs/search-filter.html) — Try the same search before and after adding a synonym.
 - [Workflow Automation & Triggers](https://starli.app/labs/workflow-automation.html) — See how order events can create tasks and label contacts. This recipe uses Wix Stores. The app lists Wix Stores and Wix CMS as requirements.
@@ -142,7 +142,7 @@ Digital Downloads became my first own app to earn revenue. When someone bought a
 
 My wife bought cake and champagne. I remember that evening better than the exact subscription amount. It was a very tangible encouragement to continue. Search & Filter and other ideas for Wix users followed.
 
-### [Digital Downloads](https://starli.app/labs/digital-downloads.html)
+### [Digital Downloads](https://starli.app/digital-downloads-demo.html)
 
 React · TypeScript · Cloudflare · Supabase
 

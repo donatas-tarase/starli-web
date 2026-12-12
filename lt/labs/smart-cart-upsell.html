@@ -20,42 +20,40 @@
   <link rel="stylesheet" href="/labs/bold.css">
   <link rel="stylesheet" href="/labs/human.css">
   <link rel="stylesheet" href="/labs/narrative.css">
-  <link rel="stylesheet" href="/labs/apps.css">
+  <link rel="stylesheet" href="/labs/apps.css?v=5da5da73">
   <script src="/labs/portfolio.js" defer></script>
   <script src="/labs/apps-demo.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Pereiti prie turinio</a>
-<header class="header"><div class="wrap nav"><a href="/lt/" class="brand"><img class="brand-star" src="/labs/assets/starli-labs-logo.png?v=2" width="38" height="38" alt="" aria-hidden="true" decoding="async">starli<span style="font-weight:400">labs.</span><small>DONATAS<br>TARASEVIČIUS</small></a><nav class="nav-links" id="navigation" aria-label="Meniu"><a href="/lt/#wix-apps">Wix programėlės</a><a href="/lt/#demos">Demonstracijos</a><a href="/lt/#app-support">Pagalba</a><a href="/lt/#services">Paslaugos</a><a href="/lt/#about">Apie mane</a></nav><div class="nav-end"><div class="language" aria-label="Kalba"><a href="/labs/smart-cart-upsell.html" lang="en">EN</a><span>/</span><a href="/lt/labs/smart-cart-upsell.html" lang="lt" aria-current="page">LT</a></div><a class="contact-small" href="#contact">Pasikalbėkime ↗</a><button class="menu" aria-expanded="false" aria-controls="navigation">Meniu</button></div></div></header>
+<header class="header"><div class="wrap nav"><a href="/lt/" class="brand"><img class="brand-star" src="/labs/assets/starli-labs-logo.png?v=2" width="38" height="38" alt="" aria-hidden="true" decoding="async">starli<span style="font-weight:400">labs.</span><small>DONATAS<br>TARASEVIČIUS</small></a><nav class="nav-links" id="navigation" aria-label="Meniu"><a href="/lt/#wix-apps">Visos programėlės</a><a href="#demo">Išbandyti</a><a href="#setup">Diegimas</a><a href="#plans">Planai</a><a href="#support">Pagalba</a></nav><div class="nav-end"><div class="language" aria-label="Kalba"><a href="/labs/smart-cart-upsell.html" lang="en">EN</a><span>/</span><a href="/lt/labs/smart-cart-upsell.html" lang="lt" aria-current="page">LT</a></div><button class="menu" aria-expanded="false" aria-controls="navigation">Meniu</button></div></div></header>
 <main id="main" class="wrap app-product">
-  <section class="app-hero">
-    <div>
+  <div class="app-hero">
+    <div class="app-intro">
       <p class="eyebrow">Smart Cart Upsell</p>
       <h1>Prie kavos – filtrų?</h1>
       <p>Išbandyk pasiūlymą šoniniame krepšelyje. Pridėk prekę ir pažiūrėk, kaip pasikeičia suma.</p>
-      <div class="app-actions"><a href="#demo" class="button primary-contact">Išbandyti 22 USD krepšelį</a> <a href="https://www.wix.com/app-market/starli-labs-smart-cart-offers">Įdiegti per „Wix“</a></div>
+      <a href="https://www.wix.com/app-market/starli-labs-smart-cart-offers" class="button primary-contact">Įdiegti per „Wix“</a>
     </div>
-    <img src="/labs/assets/app-studio/smart-cart-upsell.webp" width="1200" height="900" alt="" fetchpriority="high">
-  </section>
-  <section id="demo" aria-labelledby="demo-title">
-    <h2 id="demo-title">Išbandyti 22 USD krepšelį</h2>
-    <p>Demonstracijoje naudojami pavyzdiniai duomenys. Mokėjimų nėra.</p>
-
-    <div class="app-demo" data-cart-demo>
+    <section id="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Išbandyti 22 USD krepšelį</h2>
+      <div class="app-demo" data-cart-demo>
       <p>Kava · 22 USD</p>
       <div class="app-demo-row" data-filters hidden>Kavos filtrai · 8 USD
         <button type="button">Pašalinti filtrus</button></div>
       <p role="status">Iš viso <strong data-total>22 USD</strong></p>
       <div class="app-demo-row">
-        <button type="button" data-add>Pridėti filtrų</button>
+        <button type="button" data-add>Pridėti kavos filtrų · 8 USD</button>
         <button type="button" data-dismiss>Atmesti pasiūlymą</button>
-        <button type="button" data-reset>Atstatyti krepšelį</button>
+        <button type="button" data-reset>Pradėti iš naujo</button>
       </div>
       <details><summary>Pasiūlymas atsiskaitant · „Pro“</summary>
         <p>Atsiskaitymo pavyzdys. Kava kainuoja 22 USD. Pridėjus filtrų už 8 USD, galutinė suma būtų 30 USD.</p></details>
     </div>
-  </section>
-  <section aria-labelledby="steps-title">
+      <p class="demo-note">Naudojami pavyzdiniai duomenys. Parduotuvė nesikeičia, mokėjimų nėra.</p>
+    </section>
+  </div>
+  <section id="setup" aria-labelledby="steps-title">
     <h2 id="steps-title">Kaip pradėti</h2>
     <ol class="app-steps"><li>Pasirink „Wix Stores“ prekę ir tinkamą priedą.</li><li>Įdėk pasiūlymo valdiklį ir aktyvuok pasiūlymą.</li><li>Viešoje parduotuvėje įdėk pradinę prekę ir patikrink jos pasiūlymą šoniniame krepšelyje.</li></ol>
   </section>
@@ -65,10 +63,11 @@
     <p><a href="https://www.wix.com/app-market/starli-labs-smart-cart-offers">Žiūrėti dabartines kainas „Wix“</a></p>
   </section>
   <section id="support" aria-labelledby="faq-title">
-    <h2 id="faq-title">Klausimai ir pagalba</h2>
-    <details><summary>Ar galiu rodyti pasiūlymus atsiskaitant?</summary><p>Pasiūlymai atsiskaitant galimi su „Pro“. Nemokamame plane rodomas vienas tinkamas pasiūlymas šoniniame krepšelyje. Į nemokamo plano limitą įskaitomas ir juodraštis.</p></details>
-    <p><a href="mailto:support@starli.app">support@starli.app</a></p>
-    <a href="https://www.wix.com/app-market/starli-labs-smart-cart-offers" class="button primary-contact">Įdiegti per „Wix“</a>
+    <h2 id="faq-title">Pagalba</h2>
+    <div>
+      <details open><summary>Ar galiu rodyti pasiūlymus atsiskaitant?</summary><p>Pasiūlymai atsiskaitant galimi su „Pro“. Nemokamame plane rodomas vienas tinkamas pasiūlymas šoniniame krepšelyje. Į nemokamo plano limitą įskaitomas ir juodraštis.</p></details>
+      <p>Turi kitą klausimą? <a href="mailto:support@starli.app">Parašyk pagalbos komandai</a></p>
+    </div>
   </section>
 </main>
 <footer class="footer"><div class="wrap footer-inner"><span>© 2026 Starli Labs · Donatas Tarasevičius</span><div class="footer-links"><a href="/lt/labs/privacy.html">Privatumas</a><a href="/lt/labs/terms.html">Sąlygos</a><a href="#main">↑</a></div></div></footer>

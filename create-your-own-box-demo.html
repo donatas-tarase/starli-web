@@ -20,20 +20,24 @@
   <link rel="stylesheet" href="/assets/box-demo/demo.css">
   <link rel="stylesheet" href="/assets/box-demo/widget.css?v=b4e1cedd">
   <script type="module" src="/assets/box-demo/widget.js?v=b34558b1"></script>
-  <link rel="stylesheet" href="/labs/app-showcase.css">
+  <link rel="stylesheet" href="/labs/app-showcase.css?v=bbcce69e">
+  <link rel="alternate" hreflang="en" href="https://starli.app/create-your-own-box-demo.html">
+  <link rel="alternate" hreflang="lt" href="https://starli.app/create-your-own-box-demo.html?lang=lt">
+  <link rel="alternate" hreflang="x-default" href="https://starli.app/create-your-own-box-demo.html">
+  <script src="/labs/demo-page.js?v=95db9670" defer></script>
 </head>
 <body class="box-demo-page">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-lt="Pereiti prie turinio">Skip to content</a>
   <header class="box-site-header">
     <div class="box-shell box-site-nav">
       <a class="box-brand" href="/"><img src="/starli.png" alt="" width="34" height="34">Starli Labs</a>
       <nav aria-label="Demo navigation">
-        <a href="#build">Try the widget</a>
-        <a href="#setup">Store setup</a>
-        <a href="#plans">Plans</a>
-        <a href="#faq">FAQ</a>
+        <a href="#build" data-lt="Išbandyti">Try the widget</a>
+        <a href="#setup" data-lt="Diegimas">Store setup</a>
+        <a href="#plans" data-lt="Planai">Plans</a>
+        <a href="#faq" data-lt="DUK">FAQ</a>
       </nav>
-      <a class="box-button box-button-dark" href="https://www.wix.com/app-market/starli-labs-create-your-own-bundle">Get it on Wix</a>
+      <a class="box-button box-button-dark" href="https://www.wix.com/app-market/starli-labs-create-your-own-bundle" data-lt="Įdiegti per „Wix“">Get it on Wix</a>
     </div>
   </header>
 
@@ -42,16 +46,15 @@
       <div class="box-shell box-hero-grid">
         <div class="box-hero-copy">
           <p class="box-app-id"><img src="/assets/box-demo/app-icon.webp" alt="" width="38" height="38">Create Your Own Box</p>
-          <h1>Let shoppers build their own box.</h1>
-          <p>Turn your Wix products into a guided build-a-box experience. Set the steps, quantities and price. Let shoppers choose what goes inside.</p>
+          <h1 data-lt="Pirkėjas pats sudeda dėžutę.">Let shoppers build their own box.</h1>
+          <p data-lt="Parink dėžutės asortimentą ir leisk pirkėjams išsirinkti. Išbandyk keturių sausainių dėžutę.">Set what goes into a box and let shoppers choose their favorites. Try a box of four cookies.</p>
           <div class="box-actions">
-            <a class="box-button box-button-light" href="#build">Build a sample box <span aria-hidden="true">↓</span></a>
-            <a class="box-hero-link" href="#setup">See what you can configure</a>
+            <a class="box-button box-button-light" href="#build" data-lt="Sudėti dėžutę ↓">Build a sample box ↓</a>
           </div>
-          <p class="box-hero-note">Free plan available · Requires Wix Stores</p>
+          <p class="box-hero-note" data-lt="Yra nemokamas planas · Reikia „Wix Stores“">Free plan available · Requires Wix Stores</p>
         </div>
 
-        <section id="build" class="box-storefront" aria-labelledby="build-title">
+        <section id="build" lang="en" class="box-storefront" aria-labelledby="build-title">
           <header class="box-store-top">
             <div>
               <p class="box-store-kicker">North Batch Bakery <span class="box-store-badge">Shopper demo</span></p>
@@ -69,35 +72,34 @@
     <section id="setup" class="box-section">
       <div class="box-shell">
         <div class="box-section-heading">
-          <h2>Set the rules. Let shoppers pick.</h2>
-          <p>Use existing Wix Store products to offer mix-and-match boxes, gift sets or build-your-own bundles.</p>
+          <h2 data-lt="Sukurk dėžutę per tris žingsnius">Set up your box in three steps</h2>
         </div>
         <div class="box-lever-grid">
           <article class="box-lever">
             <img src="/labs/assets/app-studio/create-your-own-box.webp" alt="" width="1200" height="900" loading="lazy">
-            <h3>Decide what goes in</h3>
-            <p>Pick the products and variants for each step. Set a minimum, a maximum or an exact quantity. Set the minimum to zero for an optional extra.</p>
+            <h3 data-lt="Parink prekes">Decide what goes in</h3>
+            <p data-lt="Pasirink prekes, jų variantus ir kiekį. Jei priedas neprivalomas, nurodyk minimalų kiekį 0.">Pick the products and variants for each step. Set a minimum, a maximum or an exact quantity. Set the minimum to zero for an optional extra.</p>
           </article>
           <article class="box-lever">
             <img src="/labs/assets/app-studio/box-wrap.webp" alt="" width="1200" height="900" loading="lazy">
-            <h3>Charge the way you want</h3>
-            <p>Use a fixed box price, product prices only, a base price plus product prices, or a base price with included items and paid extras.</p>
+            <h3 data-lt="Nustatyk kainą">Charge the way you want</h3>
+            <p data-lt="Galima taikyti fiksuotą kainą, sumuoti prekių kainas, prie jų pridėti bazinę kainą arba atskirai apmokestinti pasirinktus priedus.">Use a fixed box price, product prices only, a base price plus product prices, or a base price with included items and paid extras.</p>
           </article>
           <article class="box-lever">
             <img src="/labs/assets/app-studio/box-design.webp" alt="" width="1200" height="900" loading="lazy">
-            <h3>Make it look like your store</h3>
-            <p>On Pro, edit shopper-facing text and style the buttons, cards and builder screens. Preview the experience before shoppers see it.</p>
+            <h3 data-lt="Įdėk valdiklį">Add the widget</h3>
+            <p data-lt="Įdėk valdiklį „Wix“ redaktoriuje ir patikrink dėžutę paskelbtoje svetainėje. „Pro“ leidžia keisti dizainą ir tekstus.">Add the widget in the Wix Editor and test the box on your published site. Pro lets you customize the design and shopper text.</p>
           </article>
         </div>
 
         <div class="box-gallery">
           <figure>
             <a href="/assets/box-demo/merchant-steps.webp"><img src="/assets/box-demo/merchant-steps.webp" alt="App Market preview showing the merchant configuring an optional additional step" width="1050" height="788" loading="lazy" decoding="async"></a>
-            <figcaption>Step configuration</figcaption>
+            <figcaption data-lt="Žingsnio nustatymai">Step configuration</figcaption>
           </figure>
           <figure>
             <a href="/assets/box-demo/merchant-design.webp"><img src="/assets/box-demo/merchant-design.webp" alt="App Market preview showing button styling alongside the shopper preview" width="1050" height="788" loading="lazy" decoding="async"></a>
-            <figcaption>Pro design controls</figcaption>
+            <figcaption data-lt="„Pro“ dizaino nustatymai">Pro design controls</figcaption>
           </figure>
         </div>
       </div>
@@ -105,70 +107,57 @@
 
     <section id="plans" class="box-section box-section-muted">
       <div class="box-shell">
-        <div class="box-section-heading">
-          <h2>One quick pick or a guided box.</h2>
-          <p>Compare the two plans, then try both setups in the widget.</p>
-        </div>
+<!-- BEGIN DEMO PLANS -->
+        <div class="box-section-heading"><h2 data-lt="Planų limitai">Plan limits</h2></div>
         <div class="box-plan-grid">
-          <article class="box-plan">
-            <h3>Free</h3>
-            <p class="box-plan-intro">A single-step box</p>
-            <ul><li>1 active box</li><li>1 step per box</li><li>Up to 10 variants per step</li></ul>
-          </article>
-          <article class="box-plan box-plan-pro">
-            <h3>Pro</h3>
-            <p class="box-plan-intro">More steps and full design controls</p>
-            <ul><li>Unlimited active boxes</li><li>Up to 10 steps per box</li><li>Up to 1,000 variants per step</li><li>Customize design and shopper text</li></ul>
-          </article>
+          <article class="box-plan"><h3>Free</h3><p data-lt="1 aktyvi dėžutė, 1 žingsnis, iki 10 pasirinkimų.">1 active box · 1 step · up to 10 choices.</p></article>
+          <article class="box-plan"><h3>Pro</h3><p data-lt="Neribotas aktyvių dėžučių skaičius, iki 10 žingsnių ir iki 1 000 pasirinkimų per žingsnį. Papildomi dizaino nustatymai.">Unlimited active boxes, up to 10 steps and up to 1,000 choices per step. Additional design controls.</p></article>
         </div>
-        <p class="box-plan-links"><a href="#build">Try both boxes ↑</a><a href="https://www.wix.com/app-market/starli-labs-create-your-own-bundle">See current pricing on Wix ↗</a></p>
+        <p class="box-plan-links"><a href="https://www.wix.com/app-market/starli-labs-create-your-own-bundle" data-lt="Žiūrėti dabartines kainas „Wix“ ↗">See current pricing on Wix ↗</a></p>
+<!-- END DEMO PLANS -->
       </div>
     </section>
 
     <section class="box-section" id="reviews">
       <div class="box-shell">
-        <div class="box-section-heading"><h2>What Wix merchants say.</h2></div>
+        <div class="box-section-heading"><h2 data-lt="Prekybininkų atsiliepimai">What Wix merchants say.</h2></div>
         <div class="box-review-grid">
           <figure class="box-review">
             <div class="box-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>“This app does exactly what I need.”</blockquote>
+            <blockquote lang="en">“This app does exactly what I need.”</blockquote>
             <figcaption>Gebenuido · Wix App Market</figcaption>
           </figure>
           <figure class="box-review">
             <div class="box-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>“Support was very attentive and quick to resolve my issue.”</blockquote>
+            <blockquote lang="en">“Support was very attentive and quick to resolve my issue.”</blockquote>
             <figcaption>Sandratelton · Wix App Market</figcaption>
           </figure>
         </div>
-        <p class="box-plan-links"><a href="https://www.wix.com/app-market/starli-labs-create-your-own-bundle">Read the full Wix reviews ↗</a></p>
+        <p class="box-plan-links"><a href="https://www.wix.com/app-market/starli-labs-create-your-own-bundle" data-lt="Visi atsiliepimai „Wix“ ↗">Read the full Wix reviews ↗</a></p>
       </div>
     </section>
 
     <section id="faq" class="box-section box-section-muted">
       <div class="box-shell box-faq">
-        <div class="box-section-heading"><h2>Frequently asked questions</h2></div>
-        <details><summary>Can I use products and variants I already sell?</summary><p>Yes. Choose from your Wix Stores catalog and select which product variants shoppers can use in each step.</p></details>
-        <details><summary>Can I require a quantity and still offer optional extras?</summary><p>Yes. Set the same minimum and maximum for an exact quantity. Use a minimum of zero for optional choices such as gift wrap.</p></details>
-        <details><summary>Can I charge extra for selected items?</summary><p>Yes. Use a base price with included items and selected extras. This works well for a gift box that includes the main products and charges for wrapping or premium picks.</p></details>
-        <details><summary>How do I put the widget on my site?</summary><p>Add the app from Wix App Market and configure a box in your dashboard. Add the Create Your Own Bundle widget in the Wix Editor, then preview and publish your store changes when ready.</p></details>
-        <details><summary>How do box choices appear in a Wix order?</summary><p>Wix shows the box SKU and groups the selected variants and quantities by step. <a href="/labs/create-your-own-box.html#order-example">See the test order and the recorded stock changes.</a></p></details>
-        <details><summary>Does the demo create a real order?</summary><p>The demo lets you build a box and see it in a local cart. On your Wix site, the installed widget uses your store’s catalog and cart.</p></details>
+        <div class="box-section-heading"><h2 data-lt="Dažniausi klausimai">Frequently asked questions</h2></div>
+        <details><summary data-lt="Ar tinka esamos prekės ir jų variantai?">Can I use products and variants I already sell?</summary><p data-lt="Taip. Kiekvienam žingsniui gali pasirinkti prekes ir jų variantus iš „Wix Stores“ katalogo.">Yes. Choose from your Wix Stores catalog and select which product variants shoppers can use in each step.</p></details>
+        <details><summary data-lt="Ar galima derinti privalomus ir neprivalomus pasirinkimus?">Can I require a quantity and still offer optional extras?</summary><p data-lt="Taip. Tiksliam kiekiui nustatyk vienodą minimalų ir maksimalų kiekį. Jei priedas neprivalomas, mažiausias kiekis turi būti nulis.">Yes. Set the same minimum and maximum for an exact quantity. Use a minimum of zero for optional choices such as gift wrap.</p></details>
+        <details><summary data-lt="Ar galiu imti papildomą mokestį už priedus?">Can I charge extra for selected items?</summary><p data-lt="Taip. Pavyzdžiui, nustatyk dėžutės kainą su pagrindinėmis prekėmis, o pakavimą arba brangesnes prekes apmokestink atskirai.">Yes. Use a base price with included items and selected extras. This works well for a gift box that includes the main products and charges for wrapping or premium picks.</p></details>
+<!-- BEGIN DEMO HELP -->
+        <details><summary data-lt="Kurį valdiklį įdėti?">Which widget should I add?</summary><p data-lt="„Bundle Builder“ valdiklis skirtas atskiram dėžučių rinkiniui, o „Linked Bundle“ – „Wix Stores“ prekės puslapiui. Jei pasirinkimai privalomi, prieš parduodamas išbandyk visus „Wix“ pirkimo mygtukus.">The standalone Bundle Builder widget gives shoppers a separate box builder. Linked Bundle belongs on a Wix Stores product page. If a box requires choices, test every Wix purchase button before selling it.</p></details>
+        <details id="order-example"><summary data-lt="Ką matysiu „Wix“ užsakyme?">What will I see in a Wix order?</summary><p data-lt="Užsakyme rodomas dėžutės SKU, o prekės su variantais ir kiekiais sugrupuotos pagal žingsnius. „Wix“ V3 bandymo užsakyme Nr. 10002 buvo viena susieta dėžutė (BUNDLE-4e699801) ir vienas komponentas žingsnyje „Pick one test item“. Komponento likutis sumažėjo nuo 10 iki 9, o atšaukus užsakymą grįžo iki 10. Susietos bazinės prekės likutis išliko 10. „Wix“ V1 bandymo užsakyme Nr. 10023 buvo po vieną variantą nuo QA1 iki QA8. Likutis tikrinamas dedant dėžutę į krepšelį. Jei pasirinkta prekė išparduota, pirkėjui reikia pasirinkti kitą prieinamą prekę.">The order lists the box SKU and groups the selected products by step, with variants and quantities. Wix V3 test order #10002 showed one linked box (BUNDLE-4e699801) and one component under “Pick one test item”. The component’s stock went from 10 to 9, then back to 10 on cancellation. The linked base product stayed at 10. Wix V1 test order #10023 showed one each of variants QA1 through QA8. The app checks availability when the shopper adds the box to the cart. If a selected item is sold out, the shopper needs to choose another available item.</p></details>
+<!-- END DEMO HELP -->
+        <details><summary data-lt="Ar bandant sukuriamas tikras užsakymas?">Does the demo create a real order?</summary><p data-lt="Ne. Dėžutę įdėsi į bandomąjį krepšelį. Tavo „Wix“ svetainėje įdiegtas valdiklis naudos tikrą katalogą ir krepšelį.">The demo lets you build a box and see it in a local cart. On your Wix site, the installed widget uses your store’s catalog and cart.</p></details>
+        <p id="support"><span data-lt="Turi kitą klausimą?">Still have a question?</span> <a href="mailto:support@starli.app" data-lt="Parašyk pagalbos komandai">Email app support</a></p>
       </div>
     </section>
-
-    <div class="box-shell">
-      <section class="box-end" aria-labelledby="box-end-title">
-        <h2 id="box-end-title">Give shoppers something they can make their own.</h2>
-        <a class="box-button box-button-light" href="https://www.wix.com/app-market/starli-labs-create-your-own-bundle">Get Create Your Own Box ↗</a>
-      </section>
-    </div>
   </main>
 
   <footer class="box-shell box-footer">
     <a href="/">Starli Labs</a>
     <nav aria-label="Support and privacy">
-      <a href="/privacy.html">Privacy</a>
-      <a href="mailto:support@starli.app">App support</a>
+      <a href="/privacy.html" data-lt="Privatumas">Privacy</a>
+      <a data-language href="?lang=lt" data-lt="English">Lietuviškai</a>
     </nav>
   </footer>
 </body>

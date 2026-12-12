@@ -5,8 +5,8 @@ Pristatyk failus, kurk dovanų dėžutes, siūlyk priedus, tobulink prekių paie
 
 ## Wix programėlės
 
-- [Digital Downloads PDF+](https://starli.app/lt/labs/digital-downloads.html) — Pristatyk failus po apmokėjimo. Nustatyk atsisiuntimo taisykles arba su „Pro“ leisk pirkėjams skaityti pažymėtą PDF naršyklėje.
-- [Create Your Own Box](https://starli.app/lt/labs/create-your-own-box.html) — Parink dėžutės asortimentą ir leisk pirkėjams išsirinkti. Išbandyk keturių sausainių dėžutę.
+- [Digital Downloads PDF+](https://starli.app/digital-downloads-demo.html?lang=lt) — Pristatyk failus po apmokėjimo. Nustatyk atsisiuntimo taisykles arba su „Pro“ leisk pirkėjams skaityti pažymėtą PDF naršyklėje.
+- [Create Your Own Box](https://starli.app/create-your-own-box-demo.html?lang=lt#build) — Parink dėžutės asortimentą ir leisk pirkėjams išsirinkti. Išbandyk keturių sausainių dėžutę.
 - [Smart Cart Upsell](https://starli.app/lt/labs/smart-cart-upsell.html) — Išbandyk pasiūlymą šoniniame krepšelyje. Pridėk prekę ir pažiūrėk, kaip pasikeičia suma.
 - [Product Search & Filter](https://starli.app/lt/labs/search-filter.html) — Pakartok tą pačią paiešką įjungęs sinonimą ir palygink rezultatus.
 - [Workflow Automation & Triggers](https://starli.app/lt/labs/workflow-automation.html) — Pažiūrėk, kaip užsakymo įvykiai gali sukurti užduotis ir pažymėti kontaktus. Pavyzdyje naudojama „Wix Stores“. Programėlės reikalavimuose nurodyta „Wix Stores“ ir „Wix CMS“.
@@ -142,7 +142,7 @@ Digital Downloads tapo pirmu mano savu appsu, pradėjusiu nešti pajamas. Kai ka
 
 Žmona nupirko tortą ir šampano. Tą vakarą prisimenu geriau nei tikslią prenumeratos sumą. Tai buvo labai konkretus padrąsinimas tęsti. Šalia atsirado Search & Filter ir kitos idėjos Wix naudotojams.
 
-### [Digital Downloads](https://starli.app/lt/labs/digital-downloads.html)
+### [Digital Downloads](https://starli.app/digital-downloads-demo.html?lang=lt)
 
 React · TypeScript · Cloudflare · Supabase
 

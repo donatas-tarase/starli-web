@@ -21,7 +21,7 @@
 .dd-nav { display: flex; align-items: center; gap: clamp(12px, 3vw, 34px); }
 .dd-nav a { font-size: .9rem; font-weight: 680; text-decoration: none; }
 .dd-nav a:hover { text-decoration: underline; }
-.dd-header-cta { flex: none; }
+.dd-header .dd-header-cta { flex: none; width: auto; }
 .dd-shell { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
 .dd-hero { padding: clamp(46px, 6.2vw, 88px) 0 clamp(42px, 5vw, 72px); background: var(--dd-wash); }
 .dd-hero-grid { display: grid; grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr); gap: clamp(26px, 3.55vw, 55px); align-items: start; }
@@ -164,7 +164,7 @@
   .dd-end { align-items: flex-start; flex-direction: column; }
 }
 @media (max-width: 520px) {
-  .dd-header .dd-header-cta { width: auto; padding-inline: 13px; font-size: .83rem; }
+  .dd-header .dd-header-cta { padding-inline: 13px; font-size: .83rem; }
 }
 @media (min-width: 681px) and (max-width: 900px) {
   .dd-hero-copy { max-width: 610px; }

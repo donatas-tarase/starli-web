@@ -20,29 +20,25 @@
   <link rel="stylesheet" href="/labs/bold.css">
   <link rel="stylesheet" href="/labs/human.css">
   <link rel="stylesheet" href="/labs/narrative.css">
-  <link rel="stylesheet" href="/labs/apps.css">
+  <link rel="stylesheet" href="/labs/apps.css?v=5da5da73">
   <script src="/labs/portfolio.js" defer></script>
   <script src="/labs/apps-demo.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="header"><div class="wrap nav"><a href="/" class="brand"><img class="brand-star" src="/labs/assets/starli-labs-logo.png?v=2" width="38" height="38" alt="" aria-hidden="true" decoding="async">starli<span style="font-weight:400">labs.</span><small>DONATAS<br>TARASEVIČIUS</small></a><nav class="nav-links" id="navigation" aria-label="Menu"><a href="/#wix-apps">Wix Apps</a><a href="/#demos">Demos</a><a href="/#app-support">Support</a><a href="/#services">Services</a><a href="/#about">About</a></nav><div class="nav-end"><div class="language" aria-label="Language"><a href="/labs/workflow-automation.html" lang="en" aria-current="page">EN</a><span>/</span><a href="/lt/labs/workflow-automation.html" lang="lt">LT</a></div><a class="contact-small" href="#contact">Let’s talk ↗</a><button class="menu" aria-expanded="false" aria-controls="navigation">Menu</button></div></div></header>
+<header class="header"><div class="wrap nav"><a href="/" class="brand"><img class="brand-star" src="/labs/assets/starli-labs-logo.png?v=2" width="38" height="38" alt="" aria-hidden="true" decoding="async">starli<span style="font-weight:400">labs.</span><small>DONATAS<br>TARASEVIČIUS</small></a><nav class="nav-links" id="navigation" aria-label="Menu"><a href="/#wix-apps">All Wix apps</a><a href="#demo">Demo</a><a href="#setup">Setup</a><a href="#plans">Plans</a><a href="#support">Support</a></nav><div class="nav-end"><div class="language" aria-label="Language"><a href="/labs/workflow-automation.html" lang="en" aria-current="page">EN</a><span>/</span><a href="/lt/labs/workflow-automation.html" lang="lt">LT</a></div><button class="menu" aria-expanded="false" aria-controls="navigation">Menu</button></div></div></header>
 <main id="main" class="wrap app-product">
-  <section class="app-hero">
-    <div>
+  <div class="app-hero">
+    <div class="app-intro">
       <p class="eyebrow">Workflow Automation &amp; Triggers</p>
       <h1>What happens after an order comes in?</h1>
       <p>See how order events can create tasks and label contacts. This recipe uses Wix Stores. The app lists Wix Stores and Wix CMS as requirements.</p>
-      <div class="app-actions"><a href="#demo" class="button primary-contact">Run a sample order</a> <a href="https://www.wix.com/app-market/349bea0d-8a34-4355-a0fa-32ffef3095a4">Get it on Wix</a></div>
+      <a href="https://www.wix.com/app-market/349bea0d-8a34-4355-a0fa-32ffef3095a4" class="button primary-contact">Get it on Wix</a>
     </div>
-    <img src="/labs/assets/app-studio/workflow-automation.webp" width="1200" height="900" alt="" fetchpriority="high">
-  </section>
-  <section id="demo" aria-labelledby="demo-title">
-    <h2 id="demo-title">Run a sample order</h2>
-    <p>This demo uses sample data and makes no purchases.</p>
-
-    <div class="app-demo" data-workflow-demo>
-      <p>Three independent events for sample order #1042.</p>
+    <section id="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Run a sample order</h2>
+      <div class="app-demo" data-workflow-demo>
+      <p>Choose an event to see what it triggers for order #1042.</p>
       <label><input type="checkbox" data-matches checked> Order contains the product required by the payment rule</label>
       <div class="app-demo-row">
         <button type="button" data-event="Succeeded · Packing task created">Order created</button>
@@ -54,8 +50,10 @@
       <p role="status">Sample triggers used <strong data-used>0</strong></p>
       <ul data-log aria-live="polite"></ul>
     </div>
-  </section>
-  <section aria-labelledby="steps-title">
+      <p class="demo-note">Sample data only. No purchases or store changes.</p>
+    </section>
+  </div>
+  <section id="setup" aria-labelledby="steps-title">
     <h2 id="steps-title">How to get started</h2>
     <ol class="app-steps"><li>Choose a Wix Stores order event.</li><li>Set the conditions and select an action.</li><li>Activate the workflow and check the resulting action in its activity log.</li></ol>
   </section>
@@ -65,10 +63,11 @@
     <p><a href="https://www.wix.com/app-market/349bea0d-8a34-4355-a0fa-32ffef3095a4">See current pricing on Wix</a></p>
   </section>
   <section id="support" aria-labelledby="faq-title">
-    <h2 id="faq-title">Questions and support</h2>
-    <details><summary>How are triggers counted?</summary><p>Matching stages can each use one trigger. An order that matches the new, paid and fulfilled stages can use three triggers. See Wix for the allowance on your plan.</p></details>
-    <p><a href="mailto:support@starli.app">support@starli.app</a></p>
-    <a href="https://www.wix.com/app-market/349bea0d-8a34-4355-a0fa-32ffef3095a4" class="button primary-contact">Get it on Wix</a>
+    <h2 id="faq-title">Help</h2>
+    <div>
+      <details open><summary>How are triggers counted?</summary><p>Matching stages can each use one trigger. An order that matches the new, paid and fulfilled stages can use three triggers. See Wix for the allowance on your plan.</p></details>
+      <p>Still have a question? <a href="mailto:support@starli.app">Email app support</a></p>
+    </div>
   </section>
 </main>
 <footer class="footer"><div class="wrap footer-inner"><span>© 2026 Starli Labs · Donatas Tarasevičius</span><div class="footer-links"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="#main">↑</a></div></div></footer>

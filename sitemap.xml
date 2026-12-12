@@ -90,14 +90,7 @@
     <loc>https://starli.app/lt/labs/bundles.html</loc>
     <lastmod>2026-11-03</lastmod>
   </url>
-  <url>
-    <loc>https://starli.app/labs/digital-downloads.html</loc>
-    <lastmod>2026-11-03</lastmod>
-  </url>
-  <url>
-    <loc>https://starli.app/lt/labs/digital-downloads.html</loc>
-    <lastmod>2026-11-03</lastmod>
-  </url>
+
   <url>
     <loc>https://starli.app/labs/search-filter.html</loc>
     <lastmod>2026-11-03</lastmod>
@@ -141,8 +134,8 @@
 <url><loc>https://starli.app/labs/workflow-automation.html</loc></url>
 <url><loc>https://starli.app/lt/labs/workflow-automation.html</loc></url>
   <url><loc>https://starli.app/digital-downloads-demo.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://starli.app/labs/create-your-own-box.html</loc><lastmod>2026-12-12</lastmod></url>
+
   <url><loc>https://starli.app/labs/smart-cart-upsell.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://starli.app/lt/labs/create-your-own-box.html</loc><lastmod>2026-12-12</lastmod></url>
+
   <url><loc>https://starli.app/lt/labs/smart-cart-upsell.html</loc><lastmod>2026-12-12</lastmod></url>
 </urlset>
