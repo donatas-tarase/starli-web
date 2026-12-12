@@ -52,6 +52,18 @@
       <h2 id="review-title">What merchants say on Wix</h2>
       <figure><blockquote lang="en">“Has been a wonderful way to deliver my PDFs to customers.”</blockquote><figcaption><a href="https://www.wix.com/app-market/digital-downloads">Ramuelrodri, Wix App Market</a></figcaption></figure>
     </section>
+  <section id="delivery-checks" aria-labelledby="delivery-checks-title">
+    <h2 id="delivery-checks-title">Delivery and access</h2>
+    <table class="app-checks" aria-labelledby="delivery-checks-title">
+      <thead><tr><th scope="col">Scenario</th><th scope="col">Checked behavior</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Multiple files and limits</th><td>A Wix test order carried both a PDF viewing link and a download link. Opening the file list used no downloads. A two-download limit allowed two downloads and blocked the third. The limit can apply to the order or to individual files.</td></tr>
+        <tr><th scope="row">Resending the email</th><td>An integration test confirmed that a resend requests delivery to the verified buyer and adds an attempt to Activity. Check the delivery status separately.</td></tr>
+        <tr><th scope="row">Expiry</th><td>The hosted PDF viewer blocked an expired link. An after-payment window starts at payment. A first-download window starts at the first download. A fixed expiry uses the configured date.</td></tr>
+        <tr><th scope="row">Full or partial refund</th><td>Integration tests verified that both Wix refund statuses revoke the app’s file access for the order. A refund from a live Wix checkout has yet to be verified.</td></tr>
+      </tbody>
+    </table>
+  </section>
   <section id="support" aria-labelledby="faq-title">
     <h2 id="faq-title">Questions and support</h2>
     <details><summary>Does online viewing prevent copies?</summary><p>Pro online viewing removes the app’s download button. Buyers can still take screenshots. Check whether your Wix product or another delivery channel sends the original file separately.</p></details>

@@ -46,6 +46,10 @@ for (const [slug, app] of entries) {
     assert.equal(copy.steps.length, 3);
     assert.equal(copy.faq.length, 2);
     assert.ok([...copy.steps, ...copy.faq].every(hasText), `${slug}: ${lang} steps and FAQ`);
+    if (slug === 'digital-downloads') {
+      assert.ok(copy.deliveryChecks.length && copy.deliveryChecks.length === app.en.deliveryChecks.length);
+      assert.ok(copy.deliveryChecks.every(row => row.length === 2 && row.every(hasText)), `${slug}: ${lang} delivery checks`);
+    }
     if (slug === 'create-your-own-box') {
       assert.equal(copy.orderFaq.length, 2, `${slug}: ${lang} order FAQ`);
       assert.ok(copy.orderFaq.every(hasText), `${slug}: ${lang} order FAQ`);
@@ -171,6 +175,16 @@ function renderProduct(slug, app, lang, index, header, footer) {
   const path = appPath(slug, lang);
   const alternateEn = base + appPath(slug, 'en');
   const demo = app.demo.startsWith('#') ? demoMarkup(slug, lt) : link(app.demo, copy.action);
+  const deliveryChecks = copy.deliveryChecks ? `
+  <section id="delivery-checks" aria-labelledby="delivery-checks-title">
+    <h2 id="delivery-checks-title">${t('Delivery and access','Pristatymas ir prieiga')}</h2>
+    <table class="app-checks" aria-labelledby="delivery-checks-title">
+      <thead><tr><th scope="col">${t('Scenario','Scenarijus')}</th><th scope="col">${t('Checked behavior','Patikrinta eiga')}</th></tr></thead>
+      <tbody>
+${copy.deliveryChecks.map(([name, result]) => `        <tr><th scope="row">${escape(name)}</th><td>${escape(result)}</td></tr>`).join('\n')}
+      </tbody>
+    </table>
+  </section>` : '';
   const review = copy.review ? `
     <section aria-labelledby="review-title">
       <h2 id="review-title">${t('What merchants say on Wix', 'Ką prekybininkai rašo „Wix“')}</h2>
@@ -225,7 +239,7 @@ ${demo.trimEnd()}
     <h2 id="plan-title">${t('Plan limits','Planų limitai')}</h2>
     <div class="apps-grid">${Object.entries(app.plans).map(([tier, text]) => `<article class="apps-card"><h3>${escape(tier)}</h3><p>${escape(text[index])}</p></article>`).join('')}</div>
     <p>${link(app.wix,t('See current pricing on Wix','Žiūrėti dabartines kainas „Wix“'))}</p>
-  </section>${review}
+  </section>${review}${deliveryChecks}
   <section id="support" aria-labelledby="faq-title">
     <h2 id="faq-title">${t('Questions and support','Klausimai ir pagalba')}</h2>
     <details><summary>${escape(copy.faq[0])}</summary><p>${escape(copy.faq[1])}</p></details>${copy.orderFaq ?

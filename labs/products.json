@@ -33,6 +33,12 @@
         "Does online viewing prevent copies?",
         "Pro online viewing removes the app’s download button. Buyers can still take screenshots. Check whether your Wix product or another delivery channel sends the original file separately."
       ],
+      "deliveryChecks": [
+        ["Multiple files and limits", "A Wix test order carried both a PDF viewing link and a download link. Opening the file list used no downloads. A two-download limit allowed two downloads and blocked the third. The limit can apply to the order or to individual files."],
+        ["Resending the email", "An integration test confirmed that a resend requests delivery to the verified buyer and adds an attempt to Activity. Check the delivery status separately."],
+        ["Expiry", "The hosted PDF viewer blocked an expired link. An after-payment window starts at payment. A first-download window starts at the first download. A fixed expiry uses the configured date."],
+        ["Full or partial refund", "Integration tests verified that both Wix refund statuses revoke the app’s file access for the order. A refund from a live Wix checkout has yet to be verified."]
+      ],
       "review": [
         "Has been a wonderful way to deliver my PDFs to customers.",
         "Ramuelrodri, Wix App Market"
@@ -50,6 +56,12 @@
       "faq": [
         "Ar peržiūra internete apsaugo nuo kopijavimo?",
         "„Pro“ peržiūroje programėlė nerodo atsisiuntimo mygtuko. Pirkėjas vis tiek gali daryti ekrano kopijas. Patikrink, ar „Wix“ prekė arba kitas pristatymo kanalas atskirai nesuteikia originalaus failo."
+      ],
+      "deliveryChecks": [
+        ["Keli failai ir limitai", "„Wix“ bandymo užsakyme veikė PDF peržiūros ir atsisiuntimo nuorodos. Failų sąrašo atvėrimas limito nenaudojo. Nustačius du atsisiuntimus, trečias buvo užblokuotas. Limitas gali būti bendras užsakymui arba taikomas atskiram failui."],
+        ["Pakartotinis laiškas", "Integracijos testas patvirtino, kad pakartotinė užklausa siunčiama patikrintam pirkėjui ir bandymas įrašomas „Activity“. Pristatymo būseną tikrink atskirai."],
+        ["Galiojimas", "PDF peržiūra atmetė nuorodą pasibaigus galiojimui. Laikotarpis po apmokėjimo prasideda apmokėjus, o laikotarpis po pirmo atsisiuntimo – pirmą kartą atsisiuntus failą. Fiksuotas galiojimas baigiasi nustatytą dieną."],
+        ["Visas arba dalinis grąžinimas", "Integracijos testai patvirtino, kad abi „Wix“ grąžinimo būsenos atšaukia programėlės prieigą prie to užsakymo failų. Grąžinimą po pirkimo viešoje „Wix“ parduotuvėje dar reikia patikrinti."]
       ],
       "review": [
         "Has been a wonderful way to deliver my PDFs to customers.",
