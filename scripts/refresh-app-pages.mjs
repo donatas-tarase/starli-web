@@ -1,4 +1,5 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import assert from 'node:assert/strict';
 
 const root = new URL('../', import.meta.url);
@@ -17,6 +18,7 @@ const escape = text => text.replace(/[&<>"']/g, char =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 const base = 'https://starli.app';
 const market = /^https:\/\/www\.wix\.com\/app-market\/[a-z0-9-]+$/;
+const hasText = value => typeof value === 'string' && value.trim().length > 0;
 const entries = Object.entries(products);
 assert.equal(entries.length, 5);
 for (const [slug, app] of entries) {
@@ -29,20 +31,50 @@ for (const [slug, app] of entries) {
   if (app.demo.startsWith('/')) {
     const [path, hash] = app.demo.slice(1).split('#');
     assert.ok(read(path).includes(`id="${hash}"`), app.demo);
+  } else {
+    assert.equal(app.demo, '#demo', `${slug}: inline demo anchor`);
   }
   assert.ok(Object.hasOwn(app.plans, 'Free'), slug);
   for (const [tier, copy] of Object.entries(app.plans)) {
     assert.ok(['Free', 'Starter', 'Growth', 'Pro'].includes(tier), tier);
     assert.equal(copy.length, 2, `${slug}: ${tier} translations`);
-    assert.ok(copy.every(Boolean));
+    assert.ok(copy.every(hasText), `${slug}: ${tier} is missing a translation`);
   }
   for (const lang of ['en', 'lt']) {
     const copy = app[lang];
-    assert.ok(copy.title && copy.summary && copy.action, `${slug}: ${lang}`);
+    assert.ok([copy.title, copy.summary, copy.action].every(hasText), `${slug}: ${lang}`);
     assert.equal(copy.steps.length, 3);
     assert.equal(copy.faq.length, 2);
-    assert.ok([...copy.steps, ...copy.faq].every(Boolean));
+    assert.ok([...copy.steps, ...copy.faq].every(hasText), `${slug}: ${lang} steps and FAQ`);
   }
+}
+
+const planChangesOption = process.argv.indexOf('--plan-changes');
+if (planChangesOption !== -1) {
+  const ref = process.argv[planChangesOption + 1];
+  assert.ok(ref && !ref.startsWith('--'), 'Provide the previously published Git ref after --plan-changes.');
+  const git = args => execFileSync('git', args, { cwd: root, encoding: 'utf8' });
+  const commit = git(['rev-parse', '--verify', '--end-of-options', `${ref}^{commit}`]).trim();
+  const previous = JSON.parse(git(['show', `${commit}:labs/products.json`]));
+  const changes = [];
+  for (const [slug, app] of entries) {
+    const before = previous[slug];
+    const plansBefore = before?.plans ?? {};
+    const names = new Set([...Object.keys(plansBefore), ...Object.keys(app.plans)]);
+    const edits = [];
+    for (const name of names) {
+      if (!Object.hasOwn(app.plans, name)) edits.push(`removed ${name}`);
+      else if (!Object.hasOwn(plansBefore, name)) edits.push(`added ${name}`);
+      else if (app.plans[name].some((copy, i) => copy !== plansBefore[name][i])) edits.push(`updated ${name} limits`);
+    }
+    if (before && before.wix !== app.wix) edits.push(`Wix link changed from ${before.wix}`);
+    if (edits.length) changes.push(`- ${app.name} — ${edits.join(', ')}. Review EN/LT support replies and the Wix App Market gallery for ${app.wix}.`);
+  }
+  for (const [slug, app] of Object.entries(previous)) {
+    if (!Object.hasOwn(products, slug)) changes.push(`- ${app.name} — removed from the catalogue. Review EN/LT support replies and the Wix App Market gallery for ${app.wix}.`);
+  }
+  console.log(changes.length ? changes.join('\n') : 'No plan, product or Wix link changes.');
+  if (!checking) process.exit(0);
 }
 
 const appPath = (slug, lang) => `${lang === 'lt' ? '/lt' : ''}/labs/${slug}.html`;

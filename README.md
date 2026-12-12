@@ -165,9 +165,12 @@ Update plan limits, links, support addresses and EN/LT copy in
 `labs/products.json`. After checking the active plans against Wix and the
 app's entitlements, update the verification date and run
 `node scripts/refresh-app-pages.mjs`. The output is committed as static HTML.
-Use `node scripts/refresh-app-pages.mjs --check` to verify that it is current.
-Use the same plan limits for support replies and check gallery captions for any
-limits affected by the change.
+Before publishing, run
+`node scripts/refresh-app-pages.mjs --check --plan-changes <published-ref>`
+with the Git commit currently published to GitHub Pages. This checks generated
+pages and reports added, changed and removed plans plus any changed Wix listing
+links. For each listed app, review the linked Wix App Market gallery for
+affected plan captions and use the generated EN/LT replies in support.
 
 Generate current plan wording for support with
 `node scripts/refresh-app-pages.mjs --support en` or `--support lt`.
