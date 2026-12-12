@@ -269,6 +269,9 @@ function BoxDemo() {
         <p className="box-cart-total"><strong>Subtotal</strong><strong>{formatBundlePrice(currency, total)}</strong></p>
       </> : <p>Your demo cart is empty.</p>}
       <p className="box-cart-note">Your selections stay on this page. The prices and products are for demonstration.</p>
+      {entries.length > 0 && <a className="box-button box-button-dark"
+        href="https://www.wix.com/app-market/starli-labs-create-your-own-bundle"
+        target="_blank" rel="noopener noreferrer">Make this box in your store</a>}
     </dialog>
   </div>;
 }
