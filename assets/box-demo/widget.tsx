@@ -188,6 +188,7 @@ function selectedItemName({ productId, variantId }: BundleSelection) {
 
 function BoxDemo() {
   const cartDialog = useRef<HTMLDialogElement>(null);
+  const [showOrder, setShowOrder] = useState(false);
   const nextId = useRef(1);
   const [entries, setEntries] = useState<CartEntry[]>([]);
   const [cartState, setCartState] = useState<CartState>('idle');
@@ -245,12 +246,13 @@ function BoxDemo() {
         onViewCart={openCart}
       />
     </div>
-    <dialog ref={cartDialog} className="box-cart-dialog" aria-labelledby="box-demo-cart-title">
+    <dialog ref={cartDialog} className="box-cart-dialog" aria-labelledby="box-demo-cart-title" onClose={() => setShowOrder(false)}>
       <div className="box-cart-heading">
-        <h2 id="box-demo-cart-title">Demo cart</h2>
+        <h2 id="box-demo-cart-title" aria-live="polite">{showOrder ? 'Sample order' : 'Demo cart'}</h2>
         <button type="button" className="box-cart-button" onClick={() => cartDialog.current?.close()}>Close</button>
       </div>
       {entries.length ? <>
+        {showOrder && <p className="box-cart-note">Preview only. No order was placed or payment taken.</p>}
         <ol className="box-cart-entries">
           {entries.map(({ id, definition, selections, price }) => <li key={id} className="box-cart-entry">
             <div className="box-cart-entry-top">
@@ -262,13 +264,19 @@ function BoxDemo() {
                 {item.quantity} × {selectedItemName(item)}
               </li>)}
             </ul>
-            <button type="button" className="box-cart-button" onClick={() => removeFromCart(id)}
-              aria-label={`Remove ${definition.title}`}>Remove</button>
+            {!showOrder && <button type="button" className="box-cart-button" onClick={() => removeFromCart(id)}
+              aria-label={`Remove ${definition.title}`}>Remove</button>}
           </li>)}
         </ol>
-        <p className="box-cart-total"><strong>Subtotal</strong><strong>{formatBundlePrice(currency, total)}</strong></p>
+        <p className="box-cart-total"><strong>{showOrder ? 'Order total' : 'Subtotal'}</strong><strong>{formatBundlePrice(currency, total)}</strong></p>
+        <button type="button" className="box-cart-button box-order-toggle" onClick={() => {
+          setShowOrder(!showOrder);
+          cartDialog.current?.scrollTo(0, 0);
+        }}>
+          {showOrder ? 'Back to demo cart' : 'View sample order'}
+        </button>
       </> : <p>Your demo cart is empty.</p>}
-      <p className="box-cart-note">Your selections stay on this page. The prices and products are for demonstration.</p>
+      {!showOrder && <p className="box-cart-note">Your selections stay on this page. The prices and products are for demonstration.</p>}
       {entries.length > 0 && <a className="box-button box-button-dark"
         href="https://www.wix.com/app-market/starli-labs-create-your-own-bundle"
         target="_blank" rel="noopener noreferrer">Make this box in your store</a>}
