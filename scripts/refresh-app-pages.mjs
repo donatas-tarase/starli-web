@@ -46,6 +46,10 @@ for (const [slug, app] of entries) {
     assert.equal(copy.steps.length, 3);
     assert.equal(copy.faq.length, 2);
     assert.ok([...copy.steps, ...copy.faq].every(hasText), `${slug}: ${lang} steps and FAQ`);
+    if (slug === 'create-your-own-box') {
+      assert.equal(copy.orderFaq.length, 2, `${slug}: ${lang} order FAQ`);
+      assert.ok(copy.orderFaq.every(hasText), `${slug}: ${lang} order FAQ`);
+    }
   }
 }
 
@@ -224,7 +228,8 @@ ${demo.trimEnd()}
   </section>${review}
   <section id="support" aria-labelledby="faq-title">
     <h2 id="faq-title">${t('Questions and support','Klausimai ir pagalba')}</h2>
-    <details><summary>${escape(copy.faq[0])}</summary><p>${escape(copy.faq[1])}</p></details>
+    <details><summary>${escape(copy.faq[0])}</summary><p>${escape(copy.faq[1])}</p></details>${copy.orderFaq ?
+      `\n    <details><summary>${escape(copy.orderFaq[0])}</summary><p id="order-example">${escape(copy.orderFaq[1])}</p></details>` : ''}
     <p>${link(`mailto:${app.support}`, app.support)}</p>
     ${link(app.wix, t('Get it on Wix','Įdiegti per „Wix“'), ' class="button primary-contact"')}
   </section>
