@@ -92,7 +92,7 @@ const versioned = path => `/${path}?v=${createHash('sha256').update(read(path)).
 function destination(slug, lang) {
   const app = products[slug];
   if (!app.demo.startsWith('/')) return appPath(slug, lang);
-  return app.demo.split('#')[0] + (lang === 'lt' ? '?lang=lt' : '');
+  return (lang === 'lt' ? '/lt' : '') + app.demo.split('#')[0];
 }
 const landing = (slug, lang) => destination(slug, lang) + (slug === 'create-your-own-box' ? '#build' : '');
 const supportOption = process.argv.indexOf('--support');
@@ -125,18 +125,54 @@ function replaceBlock(page, name, body) {
   return page.replace(match, () => markers(name, body));
 }
 
+// Use the same product identity on both languages and on Wix. Prices and
+// reviews stay on the listing so they cannot age out in search metadata.
+function productHead(slug, app, lang) {
+  const url = base + destination(slug, lang);
+  const description = app[lang].summary;
+  const name = app.name + (lang === 'lt' ? ' – „Wix Stores“ programėlė' : ' for Wix Stores');
+  const image = base + '/labs/assets/app-studio/' + slug + '-social.jpg';
+  const product = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage', '@id': url + '#webpage',
+    name, url, description, image, inLanguage: lang,
+    isPartOf: { '@type': 'WebSite', '@id': base + '/#website', name: 'Starli Labs', url: base + '/' },
+    publisher: { '@type': 'Organization', '@id': base + '/#organization', name: 'Starli Labs', url: base + '/' },
+    mainEntity: {
+      '@type': 'Service', '@id': base + destination(slug, 'en') + '#app',
+      name: app.name, description, sameAs: app.wix,
+      serviceType: lang === 'lt' ? '„Wix Stores“ programėlė' : 'Wix Stores app',
+      provider: { '@id': base + '/#organization' }
+    }
+  };
+  return `<title>${escape(name)} | Starli Labs</title>
+  <meta name="description" content="${escape(description)}">
+  <meta property="og:description" content="${escape(description)}">
+  <meta property="og:title" content="${escape(name)} | Starli Labs">
+  <meta property="og:image" content="${image}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:url" content="${url}">
+  <link rel="canonical" href="${url}">
+  <link rel="alternate" hreflang="en" href="${base}${destination(slug, 'en')}">
+  <link rel="alternate" hreflang="lt" href="${base}${destination(slug, 'lt')}">
+  <link rel="alternate" hreflang="x-default" href="${base}${destination(slug, 'en')}">
+  <script type="application/ld+json">${JSON.stringify(product).replaceAll('<', '\\u003c')}</script>`;
+}
+
 function demoMarkup(slug, lt) {
   const local = (en, lithuanian) => lt ? lithuanian : en;
   if (slug === 'search-filter') return `
     <div class="app-demo" data-search-demo>
-      <p>${local('Search for “hoodie”, then enable the sample Pro synonym and search again.', 'Ieškok „hoodie“, tada įjunk pavyzdinį „Pro“ sinonimą ir pakartok paiešką.')}</p>
+      <p>${local('Search for “hoodie”, then enable the synonym and search again.', 'Ieškok „hoodie“, tada įjunk sinonimą ir pakartok paiešką.')}</p>
       <form>
         <div class="app-demo-row">
           <label>${local('Search term', 'Paieškos frazė')} <input name="query" type="search" value="hoodie" required></label>
           <button>${local('Search', 'Ieškoti')}</button>
         </div>
         <div class="app-demo-row">
-          <label><input name="synonym" type="checkbox"> ${local('Use synonym · Pro', 'Naudoti sinonimą · „Pro“')}</label>
+          <label><input name="synonym" type="checkbox"> ${local('Use synonym', 'Naudoti sinonimą')}</label>
           <label>${local('Size', 'Dydis')} <select name="size"><option value="">${local('Any', 'Visi')}</option><option>S</option><option>M</option><option>L</option></select></label>
           <label>${local('Min USD', 'Nuo, USD')} <input name="min" type="number" min="0" max="99999"></label>
           <label>${local('Max USD', 'Iki, USD')} <input name="max" type="number" min="0" max="99999"></label>
@@ -189,8 +225,6 @@ function renderProduct(slug, app, lang, index, header, footer) {
   const t = (en, lithuanian) => lt ? lithuanian : en;
   const cart = slug === 'smart-cart-upsell';
   const copy = app[lang];
-  const path = appPath(slug, lang);
-  const alternateEn = base + appPath(slug, 'en');
   const menu = [
     [lt ? '/lt/#wix-apps' : '/#wix-apps', t('All Wix apps', 'Visos programėlės')],
     ['#demo', t('Demo', 'Išbandyti')],
@@ -209,19 +243,7 @@ function renderProduct(slug, app, lang, index, header, footer) {
 <html lang="${lang}"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>${escape(app.name)} | Starli Labs</title>
-  <meta name="description" content="${escape(copy.summary)}">
-  <meta property="og:description" content="${escape(copy.summary)}">
-  <meta property="og:title" content="${escape(app.name)} | Starli Labs">
-  <meta property="og:image" content="${base}/labs/assets/app-studio/${slug}-social.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta property="og:url" content="${base}${path}">
-  <link rel="canonical" href="${base}${path}">
-  <link rel="alternate" hreflang="en" href="${alternateEn}">
-  <link rel="alternate" hreflang="lt" href="${base}${appPath(slug, 'lt')}">
-  <link rel="alternate" hreflang="x-default" href="${alternateEn}">
+  ${productHead(slug, app, lang)}
   <link rel="icon" href="/labs/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/labs/portfolio.css">
   <link rel="stylesheet" href="/labs/bold.css">
@@ -303,6 +325,13 @@ for (const [index, lang] of ['en', 'lt'].entries()) {
   <p class="apps-section" id="app-support">${lt ? 'Reikia pagalbos?' : 'Need app support?'} ${link('mailto:support@starli.app', lt ? 'Parašyk mums' : 'Email Starli Labs')}</p>
 </section>`;
   save(home, replaceBlock(page.replace(/<header class="header">.*?<\/header>/s, () => header), 'WIX APPS', catalog));
+  const overview = prefix.slice(1) + 'index.md';
+  const summary = entries.map(([slug, app]) =>
+    `- [${app.name}](${base}${landing(slug, lang)}) — ${app[lang].summary}`).join('\n');
+  const markdown = read(overview);
+  const updated = markdown.replace(/(## Wix (?:apps|programėlės)\n\n)(?:- .+\n)+/, (_, title) => title + summary + '\n');
+  assert.ok(updated.includes(summary), 'Missing text catalog in ' + overview);
+  save(overview, updated);
   for (const [slug, app] of entries) save(appPath(slug, lang).slice(1), renderProduct(slug, app, lang, index, header, footer));
 }
 
@@ -338,7 +367,23 @@ ${checks}
   }
   page = page.replace(/\/labs\/demo-page\.js(\?v=\w+)?/,versioned('labs/demo-page.js'))
     .replace(/\/labs\/app-showcase\.css(\?v=\w+)?/,versioned('labs/app-showcase.css'));
-  save(path,page);
+  page = replaceBlock(page, 'PRODUCT META', '  ' + productHead(slug, app, 'en'));
+  const lead = `<p class="${box ? 'box' : 'dd'}-lead" data-lt="${escape(lt.summary)}">${escape(en.summary)}</p>`;
+  page = page.replace(/<p class="(?:dd|box)-lead" [^>]*>[^<]+<\/p>/, () => lead);
+  assert.ok(page.includes(lead), 'Missing lead for ' + slug);
+  save(path, page);
+
+  // Render translated text as HTML for visitors and crawlers without JS.
+  // Product demos and quoted reviews keep their original language.
+  const localized = replaceBlock(page, 'PRODUCT META', '  ' + productHead(slug, app, 'lt'))
+    .replace('<html lang="en">', '<html lang="lt">')
+    .replace(/ data-lt="([^"]*)">[^<]*/g, (_, text) => '>' + text)
+    .replaceAll('href="/"', 'href="/lt/"')
+    .replace('aria-label="Demo navigation"', 'aria-label="Demonstracija"')
+    .replace('aria-label="Support and privacy"', 'aria-label="Pagalba ir privatumas"')
+    .replace(`data-language href="${destination(slug, 'lt')}"`, `data-language href="/${path}"`);
+  assert.ok(!localized.includes(' data-lt=') && localized.includes(`data-language href="/${path}"`));
+  save('lt/' + path, localized);
 }
 
 if (stale.length) {

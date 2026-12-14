@@ -44,6 +44,54 @@
         "Kas kuria programėles internetinėms parduotuvėms?",
         "Kaip susisiekti su Donatu dėl projekto?"
       ]
+    },
+    {
+      "identifier": "urn:air:starli.app:resource:digital-downloads",
+      "displayName": "Digital Downloads PDF+",
+      "type": "text/html",
+      "url": "https://starli.app/digital-downloads-demo.html",
+      "representativeQueries": [
+        "Can I sell a PDF on Wix with a buyer watermark?",
+        "Can I send a file only with a specific product variant?"
+      ]
+    },
+    {
+      "identifier": "urn:air:starli.app:resource:create-your-own-box",
+      "displayName": "Create Your Own Box",
+      "type": "text/html",
+      "url": "https://starli.app/create-your-own-box-demo.html",
+      "representativeQueries": [
+        "How can customers build their own gift box on Wix?",
+        "Can people choose four cookies for one price and pay extra for gift wrap?"
+      ]
+    },
+    {
+      "identifier": "urn:air:starli.app:resource:smart-cart-upsell",
+      "displayName": "Smart Cart Upsell",
+      "type": "text/html",
+      "url": "https://starli.app/labs/smart-cart-upsell.html",
+      "representativeQueries": [
+        "How can I offer a related item in the Wix side cart?",
+        "Can I show an add-on at checkout?"
+      ]
+    },
+    {
+      "identifier": "urn:air:starli.app:resource:search-filter",
+      "displayName": "Product Search & Filter",
+      "type": "text/html",
+      "url": "https://starli.app/labs/search-filter.html",
+      "representativeQueries": [
+        "How can I add synonyms and product filters to Wix Stores?"
+      ]
+    },
+    {
+      "identifier": "urn:air:starli.app:resource:workflow-automation",
+      "displayName": "Workflow Automation & Triggers",
+      "type": "text/html",
+      "url": "https://starli.app/labs/workflow-automation.html",
+      "representativeQueries": [
+        "How do I create a packing task for a new Wix order?"
+      ]
     }
   ]
 }

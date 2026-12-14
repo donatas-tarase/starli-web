@@ -5,11 +5,11 @@ Deliver digital files, build gift boxes, recommend add-ons, improve product sear
 
 ## Wix apps
 
-- [Digital Downloads PDF+](https://starli.app/digital-downloads-demo.html) — Deliver files after payment. Set download rules or let buyers read a personalized PDF online with Pro.
-- [Create Your Own Box](https://starli.app/create-your-own-box-demo.html#build) — Set what goes into a box and let shoppers choose their favorites. Try a box of four cookies.
-- [Smart Cart Upsell](https://starli.app/labs/smart-cart-upsell.html) — Try a side cart offer. Add one product and watch the total change.
-- [Product Search & Filter](https://starli.app/labs/search-filter.html) — Try the same search before and after adding a synonym.
-- [Workflow Automation & Triggers](https://starli.app/labs/workflow-automation.html) — See how order events can create tasks and label contacts. This recipe uses Wix Stores. The app lists Wix Stores and Wix CMS as requirements.
+- [Digital Downloads PDF+](https://starli.app/digital-downloads-demo.html) — Deliver files after payment in Wix Stores. Limit downloads, set link expiry or let buyers read a watermarked PDF online with Pro.
+- [Create Your Own Box](https://starli.app/create-your-own-box-demo.html#build) — Let shoppers build a gift box from your Wix Stores products. Try a mix-and-match box of four cookies for one fixed price.
+- [Smart Cart Upsell](https://starli.app/labs/smart-cart-upsell.html) — Show one relevant offer in the Wix side cart or at checkout. Try a cross-sell with coffee filters or an upsell on a second bag.
+- [Product Search & Filter](https://starli.app/labs/search-filter.html) — Add a search bar and product filters to Wix Stores. Match synonyms and let shoppers filter by price, product options or stock.
+- [Workflow Automation & Triggers](https://starli.app/labs/workflow-automation.html) — Create packing tasks or label contacts when a Wix Stores order is placed, paid or fulfilled. Requires Wix Stores and Wix CMS.
 
 [Portfolio](https://starli.app/labs/work.html) · [Services](https://starli.app/#services) · [Support](mailto:support@starli.app)
 <!-- END TEXT CATALOG -->

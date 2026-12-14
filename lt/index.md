@@ -5,11 +5,11 @@ Pristatyk failus, kurk dovanų dėžutes, siūlyk priedus, tobulink prekių paie
 
 ## Wix programėlės
 
-- [Digital Downloads PDF+](https://starli.app/digital-downloads-demo.html?lang=lt) — Pristatyk failus po apmokėjimo. Nustatyk atsisiuntimo taisykles arba su „Pro“ leisk pirkėjams skaityti pažymėtą PDF naršyklėje.
-- [Create Your Own Box](https://starli.app/create-your-own-box-demo.html?lang=lt#build) — Parink dėžutės asortimentą ir leisk pirkėjams išsirinkti. Išbandyk keturių sausainių dėžutę.
-- [Smart Cart Upsell](https://starli.app/lt/labs/smart-cart-upsell.html) — Išbandyk pasiūlymą šoniniame krepšelyje. Pridėk prekę ir pažiūrėk, kaip pasikeičia suma.
-- [Product Search & Filter](https://starli.app/lt/labs/search-filter.html) — Pakartok tą pačią paiešką įjungęs sinonimą ir palygink rezultatus.
-- [Workflow Automation & Triggers](https://starli.app/lt/labs/workflow-automation.html) — Pažiūrėk, kaip užsakymo įvykiai gali sukurti užduotis ir pažymėti kontaktus. Pavyzdyje naudojama „Wix Stores“. Programėlės reikalavimuose nurodyta „Wix Stores“ ir „Wix CMS“.
+- [Digital Downloads PDF+](https://starli.app/lt/digital-downloads-demo.html) — Po apmokėjimo „Wix Stores“ parduotuvėje pristatyk failus. Ribok atsisiuntimus, nustatyk nuorodos galiojimą arba su „Pro“ rodyk PDF su vandens ženklu naršyklėje.
+- [Create Your Own Box](https://starli.app/lt/create-your-own-box-demo.html#build) — Leisk pirkėjams susidėti dovanų dėžutę iš tavo „Wix Stores“ prekių. Išbandyk keturių pasirinktų sausainių rinkinį už fiksuotą kainą.
+- [Smart Cart Upsell](https://starli.app/lt/labs/smart-cart-upsell.html) — Pasiūlyk vieną prekę „Wix“ šoniniame krepšelyje arba atsiskaitant. Išbandyk, kaip prie kavos pasiūlyti filtrų ar antrą pakuotę pigiau.
+- [Product Search & Filter](https://starli.app/lt/labs/search-filter.html) — Įdėk paieškos juostą ir prekių filtrus į „Wix Stores“. Susiek sinonimus ir leisk atrinkti prekes pagal kainą, savybes ar likutį.
+- [Workflow Automation & Triggers](https://starli.app/lt/labs/workflow-automation.html) — Automatiškai kurk pakavimo užduotis ar priskirk kontaktams žymas, kai užsakymas gaunamas, apmokamas ar įvykdomas. Reikia „Wix Stores“ ir „Wix CMS“.
 
 [Darbų aplankas](https://starli.app/lt/labs/work.html) · [Paslaugos](https://starli.app/lt/#services) · [Pagalba](mailto:support@starli.app)
 <!-- END TEXT CATALOG -->
